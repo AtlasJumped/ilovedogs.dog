@@ -1,7 +1,7 @@
 /* City meters: two bars per city (owners, volunteers). Goals and notes are in /data/cities.json.
    Owners and volunteers add the live counts from the HMR Family database (dog_counts(), see js/site.js). */
 (function () {
-  var box = document.getElementById('city-meters'); if (!box || !window.fetch) return;
+  var box = document.getElementById('city-meters'); if ((!box && !document.getElementById('goal-nums')) || !window.fetch) return;
   function n(x) { return Number(x).toLocaleString('en-US'); }
   function pct(a, b) { return b ? Math.min(100, a / b * 100) : 0; }
   function bar(label, have, goal, fmt, note) {
@@ -23,7 +23,7 @@
         bar('Dog owners signed up', c.owners, c.owners_goal, n, c.owners_note) +
         bar('Volunteers ready', c.volunteers, c.volunteers_goal, n, 'Hand-out, crowd care, entertainment and setup.') + '</div>';
     });
-    box.innerHTML = html;
+    if (box) box.innerHTML = html;
     // Dec 5 (Leo): the National Dog Day goal tracker. Sets made and boxes ready come from the data file; sign-ups and volunteers are the same live counts as the meters.
     var g = document.getElementById('goal-nums'); if (g) { var so = 0, sv = 0; d.cities.forEach(function (c) { so += c.owners; sv += c.volunteers; }); g.innerHTML = [['Sets made', d.made || 0], ['Boxes ready to ship', d.boxes || 0], ['Free sets reserved', so], ['Volunteers', sv]].map(function (x) { return '<div><b>' + n(x[1]) + '</b><span>' + x[0] + '</span></div>'; }).join(''); }
     var u = document.getElementById('city-updated'); if (u) u.textContent = ok ? 'Sign-ups and volunteers count live. Goals updated ' + d.updated + '.' : 'Updated ' + d.updated + '.';

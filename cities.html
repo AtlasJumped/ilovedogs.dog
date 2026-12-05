@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cities | ilovedogs.dog</title>
+<meta name="description" content="Reserve a free set for your city. We wait until a whole city is ready, then everyone gets their set on the same day.">
+<meta property="og:title" content="Cities | ilovedogs.dog">
+<meta property="og:description" content="Reserve a free set for your city. We wait until a whole city is ready, then everyone gets their set on the same day.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/css/site.css?v=8">
+<meta property="og:image" content="https://ilovedogs.dog/img/colour-code.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<nav class="top" aria-label="Main">
+  <a class="logo" href="/">ilovedogs<span>.dog</span></a>
+  <div class="links"><a href="/#signals">Color code</a><a href="/cities.html">Cities</a><a href="/food.html">Food</a><a href="/sick-dogs.html">Sick dogs</a><a href="/good-owners.html">Good owners</a><a href="/volunteer.html">Volunteer</a></div>
+</nav>
+</div>
+<main id="main">
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Cities</p>
+    <h1>One whole city at a time</h1>
+    <p class="lead">A few people wearing the colors will not teach anyone. A whole city seeing them on the same day will. Reserve a free set, and watch your city fill up.</p>
+  </div>
+</header>
+
+<section id="free-sets">
+  <div class="wrap">
+    <h2>Reserve a free set for your city</h2>
+    <p>We don't mail sets one at a time. If one dog wore a green collar and nobody else did, nobody would know what it means, and that owner would give up. A few people doing it will not work. When an entire city sees these colors on the same day, people catch on. So we wait until a whole city is ready, then everyone gets their set together.</p>
+    <p>A city is ready when both bars are full: enough dog owners have signed up (our goal is <b>1 in 5 dog owners</b>), and a volunteer team is ready to hand them out. Our target for the first city is National Dog Day, August 26, 2027. If a city fills up sooner, we may start sooner.</p>
+    <div class="card goal" id="goal">
+      <p class="eyebrow">Goal tracker</p>
+      <h3>First city on National Dog Day: August 26, 2027</h3>
+      <div class="goal-nums" id="goal-nums" aria-live="polite"><div><b>0</b><span>Sets made</span></div><div><b>0</b><span>Boxes ready to ship</span></div><div><b>0</b><span>Free sets reserved</span></div><div><b>0</b><span>Volunteers</span></div></div>
+      <p class="note">We are at the start, and we show the real numbers. National Dog Day is August 26 each year (<a href="https://www.nationaldogday.com/" target="_blank" rel="noopener">nationaldogday.com</a>).</p>
+    </div>
+    <div class="cities" id="city-meters" aria-live="polite"><p class="note">Loading the city meters...</p></div>
+    <p class="note" id="city-updated"></p>
+    <p>Not in LA or DC? Reserve anyway and tell us your city. Every city with enough sign-ups gets its own meters.</p>
+    <form class="card" data-send="ilovedogs.dog: set reservation" data-ok="You're on the list! We'll email you when your city's drop day is set, with the place and time." style="margin-top:14px">
+      <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
+      <div class="row two">
+        <div><label for="r-name">Your name</label><input id="r-name" name="name" required autocomplete="name"></div>
+        <div><label for="r-email">Email</label><input id="r-email" type="email" name="email" required autocomplete="email"></div>
+      </div>
+      <div class="row two" style="margin-top:12px">
+        <div><label for="r-city">City</label>
+          <select id="r-city" name="city" required><option value="">Choose one</option><option>Los Angeles</option><option>Washington, DC</option><option>Another city (tell us below)</option></select></div>
+        <div><label for="r-zip">ZIP code or neighborhood</label><input id="r-zip" name="area" autocomplete="postal-code"></div>
+      </div>
+      <div class="row two" style="margin-top:12px">
+        <div><label for="r-dogs">How many dogs?</label>
+          <select id="r-dogs" name="dogs"><option>1</option><option>2</option><option>3</option><option>4 or more</option><option>I'm a rescue, shelter or trainer</option></select></div>
+        <div><label for="r-h">Shoulder height (from the slider)</label><input id="r-h" name="shoulder_height" placeholder="e.g. 16 in, size M"></div>
+      </div>
+      <fieldset style="margin-top:12px">
+        <legend>Which color sets?</legend>
+        <div class="checks">
+          <label><input type="checkbox" name="colours" value="Green"> Green</label>
+          <label><input type="checkbox" name="colours" value="Yellow"> Yellow</label>
+          <label><input type="checkbox" name="colours" value="Red"> Red</label>
+        </div>
+      </fieldset>
+      <div class="row two" style="margin-top:12px">
+        <div><label for="r-neck">Neck around (if you measured)</label><input id="r-neck" name="neck" placeholder="e.g. 15 in"></div>
+        <div><label for="r-leg">Front leg around (if you measured)</label><input id="r-leg" name="leg" placeholder="e.g. 6 in"></div>
+      </div>
+      <div style="margin-top:12px"><label for="r-note">Your city if it's not listed, breed, more dogs, anything else?</label><textarea id="r-note" name="note"></textarea></div>
+      <p class="note">You pick your set up at your city's drop day, so we don't need your home address.</p>
+      <div class="btn-row"><button class="btn" type="submit">Reserve my free set</button></div>
+      <p class="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2>How this will work</h2>
+    <ol class="steps-list">
+      <li><b>You reserve a set</b> for your city. It's free.</li>
+      <li><b>Your city's meters fill up:</b> dog owners and volunteers.</li>
+      <li><b>We make every set</b> for that city and pack each one sealed and labeled with its owner's name.</li>
+      <li><b>We ship one big box,</b> or a few, to a public spot, like Santa Monica beach for Los Angeles, and you can follow it here.</li>
+      <li><b>Drop day:</b> everyone picks up their set together, and the whole city sees the colors at once.</li>
+      <li><b>Every walk teaches someone.</b> People see the colors, learn the code and pass it on.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="drop-day">
+  <div class="wrap">
+    <div class="card">
+      <h2>Drop day</h2>
+      <p>Each drop is a big public event. One box goes to the hand-out spot instead of thousands of separate packages, which keeps the cost per set low. Inside, every set is sealed and labeled so volunteers can find yours fast.</p>
+      <p>We'll post the place and time here, with a live tracker for the box, as soon as a city's meters are full.</p>
+      <div class="card" style="box-shadow:none;margin-top:10px"><b>Box tracker</b><p class="note" style="margin:4px 0 0">No box has shipped yet. Tracking appears here when the first one leaves.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="strategy">
+  <div class="wrap">
+    <div class="card">
+      <h2>Our plan to make it catch on</h2>
+      <p>For this to work, society has to see these colors everywhere. Others have tried color-coded collars and leashes before, and it never caught on. For humanity to get past this problem, one effort has to break through, and we intend for this to be it.</p>
+      <p>Our bet is the combination: this site, every set free for everyone, and a plan that covers what usually goes wrong. The goal is one month when it's in the news and everyone gets excited, because from then on every dog lover can see whether they can go play with a dog on the street.</p>
+      <p>That's why we launch city by city, all at once. Thousands of dogs in the same colors on the same day is news. One dog alone isn't.</p>
+    </div>
+  </div>
+</section>
+</main>
+<script src="/js/cities.js?v=5"></script>
+<footer>
+  <div class="wrap">
+    <p><b>ilovedogs.dog</b> is run by a very small team who wants to do good things for humanity.</p>
+    <p><a href="/">Home</a> · <a href="/#signals">Color code</a> · <a href="/cities.html">Cities</a> · <a href="/food.html">Food</a> · <a href="/sick-dogs.html">Sick dogs</a> · <a href="/good-owners.html">Good owners</a> · <a href="/volunteer.html">Volunteer</a> · <a href="/volunteer.html#community-form">Say hello</a> · <a href="https://elevat.ing/">Our other sites</a></p>
+  </div>
+</footer>
+<script src="/js/site.js?v=5"></script>
+<script src="https://hmrfamily.life/x/hmr-dock.js?v=6.12.2" data-site="ilovedogs.dog" data-tier="experiment" defer></script>
+</body>
+</html>

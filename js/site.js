@@ -132,3 +132,6 @@
     else say(text + ' ' + url);
   });
 })();
+
+/* Dec 5: the size picked on the home page fills the reservation form on the Cities page */
+(function () { try { var f = document.getElementById('r-h'), v = localStorage.getItem('ild-size'); if (f && v && !f.value) f.value = v; } catch (e) { } })();

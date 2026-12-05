@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volunteer | ilovedogs.dog</title>
+<meta name="description" content="Help hand out free sets on drop day, share the color code, or point us to your dog community.">
+<meta property="og:title" content="Volunteer | ilovedogs.dog">
+<meta property="og:description" content="Help hand out free sets on drop day, share the color code, or point us to your dog community.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/css/site.css?v=8">
+<meta property="og:image" content="https://ilovedogs.dog/img/colour-code.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<nav class="top" aria-label="Main">
+  <a class="logo" href="/">ilovedogs<span>.dog</span></a>
+  <div class="links"><a href="/#signals">Color code</a><a href="/cities.html">Cities</a><a href="/food.html">Food</a><a href="/sick-dogs.html">Sick dogs</a><a href="/good-owners.html">Good owners</a><a href="/volunteer.html">Volunteer</a></div>
+</nav>
+</div>
+<main id="main">
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Volunteer</p>
+    <h1>Help make it work</h1>
+    <p class="lead">Drop days need people: to hand out sets, look after the crowd, and make it a good day for dogs. You can also help from home.</p>
+  </div>
+</header>
+
+<section id="volunteer">
+  <div class="wrap">
+    <h2>Volunteer for a drop day</h2>
+    <p>Every drop needs people to hand out sets, look after the crowd, entertain the dogs and the humans, and set up. Tell us what you'd like to do. You can just talk.</p>
+    <form class="card" data-send="ilovedogs.dog: volunteer" data-ok="Thank you! We'll be in touch when your city's drop day gets close.">
+      <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
+      <div class="row two">
+        <div><label for="v-city">City</label><input id="v-city" name="city" required placeholder="e.g. Los Angeles"></div>
+        <div><label for="v-name">Your name (optional)</label><input id="v-name" name="name" autocomplete="name"></div>
+      </div>
+      <fieldset style="margin-top:12px">
+        <legend>What would you like to do?</legend>
+        <div class="checks">
+          <label><input type="checkbox" name="roles" value="Hand out sets"> Hand out sets</label>
+          <label><input type="checkbox" name="roles" value="Crowd care"> Crowd care</label>
+          <label><input type="checkbox" name="roles" value="Entertainment"> Entertainment</label>
+          <label><input type="checkbox" name="roles" value="Setup and pack-down"> Setup and pack-down</label>
+          <label><input type="checkbox" name="roles" value="Photos and video"> Photos and video</label>
+        </div>
+      </fieldset>
+      <div style="margin-top:12px">
+        <label for="v-say">Tell us in your own words, and how we can reach you</label>
+        <button class="btn ghost mic" type="button" data-mic="v-say">&#127897; Talk instead of typing</button>
+        <p class="note" id="v-say-st" aria-live="polite"></p>
+        <textarea id="v-say" name="message" required placeholder="What you'd like to do, and any way to reach you: email, phone or social handle."></textarea>
+      </div>
+      <p class="note">Share only the contact details you're happy for us to use. We use them only to plan drop days.</p>
+      <div class="btn-row"><button class="btn" type="submit">Sign me up</button></div>
+      <p class="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section id="help">
+  <div class="wrap">
+    <h2>Help make it work</h2>
+    <p>Here's how you can help it spread:</p>
+    <div class="grid two">
+      <div class="card">
+        <h3>1. Share it</h3>
+        <p>Send this site to your dog friends and encourage them to get their own free set.</p>
+        <div class="btn-row"><button class="btn" type="button" id="share-btn">Share this site</button></div>
+        <p class="status" id="share-st" role="status" aria-live="polite"></p>
+      </div>
+      <div class="card">
+        <h3>2. Point us to your community</h3>
+        <p>If you're part of a dog park group, rescue, club or online community that would love this, tell us. It helps us choose the next cities and find drop-day volunteers.</p>
+      </div>
+    </div>
+    <form class="card" id="community-form" style="margin-top:14px" data-send="ilovedogs.dog: community lead" data-ok="Thank you! We've saved it for the next wave.">
+      <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
+      <div class="row two">
+        <div><label for="l-what">Community name</label><input id="l-what" name="community" required></div>
+        <div><label for="l-where">Where it is (city, website or group link)</label><input id="l-where" name="where"></div>
+      </div>
+      <div class="row two" style="margin-top:12px">
+        <div><label for="l-size">About how many dog owners?</label><input id="l-size" name="size"></div>
+        <div><label for="l-email">Your email (so we can follow up with you)</label><input id="l-email" type="email" name="email" autocomplete="email"></div>
+      </div>
+      <div style="margin-top:12px"><label for="l-note">Why they'd be a good fit</label><textarea id="l-note" name="note"></textarea></div>
+      <p class="note">Please only share contact details for people or groups who are happy to hear from us.</p>
+      <button class="btn" type="submit">Send this community</button>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+    <p style="margin-top:14px">We just want to elevate humanity, one dog walk at a time.</p>
+  </div>
+</section>
+</main>
+<script src="/js/cities.js?v=5"></script>
+<footer>
+  <div class="wrap">
+    <p><b>ilovedogs.dog</b> is run by a very small team who wants to do good things for humanity.</p>
+    <p><a href="/">Home</a> · <a href="/#signals">Color code</a> · <a href="/cities.html">Cities</a> · <a href="/food.html">Food</a> · <a href="/sick-dogs.html">Sick dogs</a> · <a href="/good-owners.html">Good owners</a> · <a href="/volunteer.html">Volunteer</a> · <a href="#community-form">Say hello</a> · <a href="https://elevat.ing/">Our other sites</a></p>
+  </div>
+</footer>
+<script src="/js/site.js?v=5"></script>
+<script src="https://hmrfamily.life/x/hmr-dock.js?v=6.12.2" data-site="ilovedogs.dog" data-tier="experiment" defer></script>
+</body>
+</html>

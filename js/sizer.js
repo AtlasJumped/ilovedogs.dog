@@ -34,7 +34,8 @@
     $('r-collar').textContent = isWolf ? 'We will make one' : s.neck + ' / ' + s.cw;
     $('r-sleeve').textContent = isWolf ? 'We will make one' : s.leg + ' / ' + s.sw;
     var f = $('r-h'); if (f && (!f.value || f.dataset.auto === '1')) { f.value = h + ' in, size ' + (isWolf ? 'custom' : s.k); f.dataset.auto = '1'; }
+    try { if (touched) localStorage.setItem('ild-size', h + ' in, size ' + (isWolf ? 'custom' : s.k)); } catch (e) { }
   }
   var f0 = $('r-h'); if (f0) f0.addEventListener('input', function () { f0.dataset.auto = '0'; });
-  r.addEventListener('input', upd); upd();
+  var touched = false; r.addEventListener('input', function () { touched = true; upd(); }); upd();
 })();
