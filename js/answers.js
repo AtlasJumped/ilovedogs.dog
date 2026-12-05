@@ -31,7 +31,7 @@
     [/\b(ate|eaten|eat|eats|eating|swallow\w*|drank|drink|drunk|lick\w*|chew\w*|got into|gotten into|ingest\w*|consum\w*)\b/g, ' ate '],
     [/\b(shak\w+|trembl\w+|twitch\w+|convuls\w+)\b/g, ' shaking seizure '],
     [/\b(wobbl\w+|stagger\w+|stumbl\w+|off balance|losing balance|lost balance|drunk walking)\b/g, ' staggering '],
-    [/\b(hit by (?:a |the )?(?:car|truck|bike))\b/g, ' hit by car bleeding '],
+    [/\b(hit by (?:a |the )?(?:car|truck|bike))\b/g, ' trauma injured '],
     [/\b(vet|veterinarian|doctor|er|emergency room|animal hospital)\b/g, ' vet ']
   ];
   /* signs that mean "go now", from the AVMA emergency list; shown whether or not a card matches */
@@ -102,7 +102,7 @@
 
   function el(tag, cls, txt) { var e = d.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
   function ul(items) { var u = el('ul'); items.forEach(function (x) { u.appendChild(el('li', '', x)); }); return u; }
-  var URG = { now: ['Go to a vet now', 'no'], call: ['Call your vet or poison control now', 'no'], watch: ['Know the emergency signs', 'maybe'], info: ['Information', 'lead'] };
+  var URG = { now: ['Go to a vet now', 'no'], vet: ['Call your vet', 'maybe'], call: ['Call your vet or poison control now', 'no'], watch: ['Know the emergency signs', 'maybe'], info: ['Information', 'lead'] };
 
   function render(c) {
     var w = el('article', 'ans'); w.id = 'a-' + c.id;
@@ -162,7 +162,7 @@
   }
   form.addEventListener('submit', function (e) { e.preventDefault(); var q = box.value.trim(); if (q) show(q); });
 
-  fetch('/data/answers.json?v=1').then(function (r) { return r.json(); }).then(function (j) {
+  fetch('/data/answers.json?v=2').then(function (r) { return r.json(); }).then(function (j) {
     CARDS = j.cards || []; index(); browse();
     if (meta) { var src = {}; CARDS.forEach(function (c) { (c.src || []).forEach(function (s) { src[s.u] = 1; }); }); meta.textContent = CARDS.length + ' answers so far, from ' + Object.keys(src).length + ' sources. Last updated ' + (j.updated || '') + '. More are being gathered now.'; }
     function fromHash() { var h = (location.hash || '').replace(/^#a-/, ''); if (!h || h === location.hash) return; for (var i = 0; i < CARDS.length; i++) if (CARDS[i].id === h) { out.textContent = ''; out.hidden = false; out.appendChild(render(CARDS[i])); break; } }

@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "updated": "2026-12-05",
  "cards": [
   {
@@ -540,7 +540,6 @@
     "rodenticide",
     "ate something",
     "ate something bad",
-    "swallowed",
     "got into",
     "pills",
     "medicine",
@@ -650,12 +649,18 @@
     "Without treatment it is fatal. With medical and surgical care, Cornell reports survival of over 80 percent, depending on how severe it is and how fast care starts.",
     "Large, deep-chested dogs are most at risk, though it can happen in any dog. Cornell names Great Danes, Saint Bernards, Weimaraners, Irish Setters, Standard Poodles, Basset Hounds, and Doberman Pinschers.",
     "Other risk factors Cornell lists: a parent or sibling who had it, eating fast, one large meal a day, older age, a nervous temperament, a raised food bowl, and exercise soon after eating.",
-    "Prevention Cornell describes: two or more smaller meals a day, less activity after meals, no raised bowl, and for at-risk breeds a surgery called gastropexy that fixes the stomach in place."
+    "Prevention Cornell describes: two or more smaller meals a day, less activity after meals, no raised bowl, and for at-risk breeds a surgery called gastropexy that fixes the stomach in place.",
+    "The Merck Veterinary Manual's page for dog owners says about 25 to 30 percent of dogs with bloat die. Cornell's figure of over 80 percent survival is for dogs that get medical and surgical care.",
+    "Merck also lists stress, a lean body, and a fearful or aggressive temperament as risk factors, and says bloat often follows a big meal and then exercise."
    ],
    "src": [
     {
      "t": "Cornell Riney Canine Health Center: gastric dilatation volvulus (GDV) or bloat",
      "u": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/gastric-dilatation-volvulus-gdv-or-bloat"
+    },
+    {
+     "t": "Merck Veterinary Manual, dog owners: Disorders of the Stomach and Intestines in Dogs",
+     "u": "https://www.merckvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs"
     }
    ]
   },
@@ -683,16 +688,22 @@
    "do": [
     "Start cooling your dog right away by wetting it with cool water.",
     "Drive to a vet now. On the way, put your dog in front of the car's air conditioning.",
-    "The American Veterinary Medical Association lists heat stress and heatstroke among the emergencies that need a vet right away."
+    "The American Veterinary Medical Association lists heat stress and heatstroke among the emergencies that need a vet right away.",
+    "Merck adds: move your dog out of the heat, cool the head and body, especially the belly, use a fan, and offer small amounts of water once the temperature starts to drop."
    ],
-   "dont": [],
+   "dont": [
+    "Do not put your dog into a tub of cold water. Merck warns against it."
+   ],
    "know": [
     "Heatstroke is life-threatening. The body gets too hot to cool itself, which can badly damage organs.",
     "Cornell gives a dog's normal temperature as about 100.5 to 102.5 degrees Fahrenheit, and heatstroke as 105 degrees or higher.",
     "Signs: heavy panting, drooling, vomiting, bloody diarrhea, weakness, confusion, seizures, and collapse.",
     "Higher risk: short-muzzled breeds such as Pugs and Bulldogs, older dogs, overweight dogs, dogs with thick or dark coats, and dogs with breathing or heart problems.",
     "Cornell says many dogs do not survive heatstroke. Early recognition and treatment improve the odds.",
-    "Prevention: never leave a dog alone in a car, skip hard exercise in hot and humid weather, give shade and water, and avoid walks in the hottest part of the day."
+    "Prevention: never leave a dog alone in a car, skip hard exercise in hot and humid weather, give shade and water, and avoid walks in the hottest part of the day.",
+    "The Merck Veterinary Manual lists these signs: hot skin, vomiting, drooling, fast panting, distress, clumsy movement, collapse, and unconsciousness.",
+    "Merck says short-nosed breeds can overheat from stress or excitement even on a cool day.",
+    "The sources we have opened do not fully agree on how to cool a dog. Cornell says to wet the dog with cool water. Merck allows cool water, ice packs, or wet towels, and warns against cold-water immersion."
    ],
    "src": [
     {
@@ -702,6 +713,10 @@
     {
      "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
      "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    },
+    {
+     "t": "Merck Veterinary Manual: What to Do in a Dog or Cat Emergency",
+     "u": "https://merckvetmanual.com/special-pet-topics/emergencies/emergency-care-for-dogs-and-cats"
     }
    ]
   },
@@ -720,7 +735,14 @@
     "sick to stomach",
     "nausea",
     "keeps vomiting",
-    "vomited"
+    "vomited",
+    "vomiting blood",
+    "blood in vomit",
+    "coffee grounds",
+    "yellow vomit",
+    "bile",
+    "foam",
+    "white foam"
    ],
    "urg": "watch",
    "flags": [
@@ -737,7 +759,9 @@
    "know": [
     "The American Veterinary Medical Association counts vomiting as an emergency when it happens more than two times in 24 hours, or when it comes with obvious illness or with any other emergency sign.",
     "Trying to vomit with nothing coming up, with a swollen belly, can be bloat. That is an emergency.",
-    "We have not yet opened sources on the causes of vomiting, so we do not list them here."
+    "The Merck Veterinary Manual says vomit from an inflamed stomach may hold food, bile, froth, fresh blood, or digested blood that looks like coffee grounds.",
+    "With parvovirus, Merck describes vomiting followed by bloody diarrhea within 1 to 2 days.",
+    "We have opened only a few sources on the causes of vomiting so far, so this list is not complete."
    ],
    "src": [
     {
@@ -747,6 +771,10 @@
     {
      "t": "Cornell Riney Canine Health Center: gastric dilatation volvulus (GDV) or bloat",
      "u": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/gastric-dilatation-volvulus-gdv-or-bloat"
+    },
+    {
+     "t": "Merck Veterinary Manual, dog owners: Disorders of the Stomach and Intestines in Dogs",
+     "u": "https://www.merckvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs"
     }
    ]
   },
@@ -764,7 +792,12 @@
     "bloody diarrhea",
     "bloody stool",
     "blood in poop",
-    "soft stool"
+    "soft stool",
+    "mucus in poop",
+    "mucus in stool",
+    "colitis",
+    "imodium",
+    "pepto"
    ],
    "urg": "watch",
    "flags": [
@@ -776,16 +809,23 @@
     "If it is more than two times in 24 hours, there is blood, or your dog seems ill, go to a vet now.",
     "Any concern about your dog's health is worth at least a call to your vet."
    ],
-   "dont": [],
+   "dont": [
+    "Do not give medicine for diarrhea unless your vet recommends it. Merck says so."
+   ],
    "know": [
     "The American Veterinary Medical Association counts diarrhea as an emergency when it happens more than two times in 24 hours, or when it comes with obvious illness or with any other emergency sign.",
     "Blood from the rectum is on the same emergency list.",
-    "We have not yet opened sources on the causes of diarrhea, so we do not list them here."
+    "The Merck Veterinary Manual describes large-bowel diarrhea (colitis) as frequent, small, loose stools with mucus and sometimes blood, with straining and urgency.",
+    "We have opened only a few sources on the causes of diarrhea so far, so this list is not complete."
    ],
    "src": [
     {
      "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
      "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    },
+    {
+     "t": "Merck Veterinary Manual, dog owners: Disorders of the Stomach and Intestines in Dogs",
+     "u": "https://www.merckvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs"
     }
    ]
   },
@@ -843,21 +883,32 @@
     "coughing",
     "blue gums",
     "blue tongue",
-    "labored breathing"
+    "labored breathing",
+    "something stuck in throat",
+    "stuck in throat",
+    "pawing at mouth"
    ],
    "urg": "now",
    "flags": [],
    "do": [
-    "Go to a vet or emergency animal hospital now."
+    "Go to a vet or emergency animal hospital now.",
+    "Merck suggests thumping between the shoulder blades, or several quick squeezes on both sides of the rib cage."
    ],
-   "dont": [],
+   "dont": [
+    "Do not put your fingers in your dog's mouth. Merck warns against it."
+   ],
    "know": [
-    "The American Veterinary Medical Association lists choking, trouble breathing, and nonstop coughing or gagging among the emergencies that need a vet right away."
+    "The American Veterinary Medical Association lists choking, trouble breathing, and nonstop coughing or gagging among the emergencies that need a vet right away.",
+    "Signs of choking, from the Merck Veterinary Manual: coughing, drooling, gagging, and pawing at the mouth."
    ],
    "src": [
     {
      "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
      "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    },
+    {
+     "t": "Merck Veterinary Manual: What to Do in a Dog or Cat Emergency",
+     "u": "https://merckvetmanual.com/special-pet-topics/emergencies/emergency-care-for-dogs-and-cats"
     }
    ]
   },
@@ -890,7 +941,9 @@
     "Coughing up blood, or blood in the urine"
    ],
    "do": [
-    "If any of those fit, go to a vet or emergency animal hospital now."
+    "If any of those fit, go to a vet or emergency animal hospital now.",
+    "To slow bleeding, press firmly on the wound, then wrap it with gauze or clean towels, firm but not too tight.",
+    "If blood soaks through, do not take the bandage off. Add more on top and keep pressing."
    ],
    "dont": [],
    "know": [
@@ -900,6 +953,10 @@
     {
      "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
      "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    },
+    {
+     "t": "Merck Veterinary Manual: What to Do in a Dog or Cat Emergency",
+     "u": "https://merckvetmanual.com/special-pet-topics/emergencies/emergency-care-for-dogs-and-cats"
     }
    ]
   },
@@ -917,8 +974,6 @@
     "straining",
     "straining to pee",
     "straining to poop",
-    "constipated",
-    "constipation",
     "not peeing",
     "not pooping",
     "cant urinate",
@@ -1118,12 +1173,19 @@
     "wont wake up",
     "won't wake up",
     "not responding",
-    "pale gums"
+    "pale gums",
+    "cpr",
+    "not breathing",
+    "no heartbeat",
+    "chest compressions",
+    "heart stopped"
    ],
    "urg": "now",
    "flags": [],
    "do": [
-    "Go to a vet or emergency animal hospital now."
+    "Go to a vet or emergency animal hospital now.",
+    "Merck says to check breathing by watching the chest, feel for a heartbeat with a hand on the chest, and call your vet or an emergency hotline for chest compression instructions.",
+    "Merck gives a chest compression rate of about 100 to 120 a minute, kept up until your dog breathes on its own or veterinary help takes over."
    ],
    "dont": [],
    "know": [
@@ -1146,6 +1208,10 @@
     {
      "t": "U.S. Food and Drug Administration: Paws Off Xylitol; It's Dangerous for Dogs",
      "u": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs"
+    },
+    {
+     "t": "Merck Veterinary Manual: What to Do in a Dog or Cat Emergency",
+     "u": "https://merckvetmanual.com/special-pet-topics/emergencies/emergency-care-for-dogs-and-cats"
     }
    ]
   },
@@ -1168,17 +1234,289 @@
    "flags": [],
    "do": [
     "If any of those fit, go to a vet or emergency animal hospital now.",
-    "If you are not sure, call your vet."
+    "If you are not sure, call your vet.",
+    "Merck says emergency care often starts with a phone call: the vet can tell you what first aid to give and how to move your dog safely."
    ],
    "dont": [],
    "know": [
     "The American Veterinary Medical Association lists these as needing a vet right away: severe bleeding or bleeding that does not stop within 5 minutes; choking, trouble breathing, or nonstop coughing or gagging; blood from the nose, mouth, or rectum, coughed up, or in the urine; being unable to urinate or pass stool, or pain when trying; an eye injury; a known or suspected poisoning; seizures or staggering; a broken bone, severe lameness, or a leg that cannot move; obvious pain or extreme anxiety; heat stress or heatstroke; vomiting or diarrhea more than two times in 24 hours, or with obvious illness; no drinking for 24 hours or more; and unconsciousness.",
-    "The same page says any concern about your pet's health is worth at least a call to your vet."
+    "The same page says any concern about your pet's health is worth at least a call to your vet.",
+    "The Merck Veterinary Manual gives a similar list: poisoning, severe pain, severe or uncontrolled bleeding, trouble breathing, eye injuries, and a suspected broken bone or a limb that cannot move."
    ],
    "src": [
     {
      "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
      "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    },
+    {
+     "t": "Merck Veterinary Manual: What to Do in a Dog or Cat Emergency",
+     "u": "https://merckvetmanual.com/special-pet-topics/emergencies/emergency-care-for-dogs-and-cats"
+    }
+   ]
+  },
+  {
+   "id": "swallowed",
+   "g": "Ate something",
+   "title": "My dog swallowed something that is not food (a sock, toy, string, or bone)",
+   "asks": [
+    "sock",
+    "socks",
+    "toy",
+    "string",
+    "yarn",
+    "thread",
+    "fabric",
+    "cloth",
+    "towel",
+    "underwear",
+    "rock",
+    "rocks",
+    "stone",
+    "stick",
+    "corn cob",
+    "needle",
+    "sewing needle",
+    "ball",
+    "tennis ball",
+    "plastic",
+    "plastic bag",
+    "hair tie",
+    "foreign body",
+    "foreign object",
+    "swallowed object",
+    "obstruction",
+    "blockage",
+    "intestinal blockage",
+    "blocked intestine",
+    "squeaker",
+    "rubber",
+    "rope toy",
+    "tampon",
+    "diaper",
+    "bone stuck"
+   ],
+   "urg": "vet",
+   "flags": [
+    "Vomiting, belly pain, or a swollen belly after swallowing something",
+    "Not eating, or very low energy"
+   ],
+   "do": [
+    "Call your vet and say what your dog swallowed and when.",
+    "Tell the vet if your dog could have reached string, yarn, fabric, sewing needles, or if a toy is missing. Merck asks owners to report these."
+   ],
+   "dont": [],
+   "know": [
+    "A swallowed object can block the stomach or intestine.",
+    "Signs of a blocked small intestine, from the Merck Veterinary Manual: low energy, not eating, vomiting, diarrhea, weight loss, belly pain or swelling, an abnormal temperature, dehydration, and shock. Without treatment, a dog can die from shock.",
+    "Merck says surgery is usually needed for an object that blocks the gut. Small, smooth objects may pass while the vet follows them with repeat x-rays, and some objects in the stomach can be taken out with a scope.",
+    "Young, large-breed dogs are the most likely to swallow objects that block the gut, and many dogs do it again."
+   ],
+   "src": [
+    {
+     "t": "Merck Veterinary Manual, dog owners: Disorders of the Stomach and Intestines in Dogs",
+     "u": "https://www.merckvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs"
+    }
+   ]
+  },
+  {
+   "id": "burn",
+   "g": "Emergencies",
+   "title": "My dog got burned",
+   "asks": [
+    "burn",
+    "burned",
+    "burnt",
+    "scald",
+    "scalded",
+    "hot water",
+    "boiling water",
+    "chemical burn",
+    "electrical burn",
+    "chewed a cord",
+    "electric cord",
+    "fire",
+    "stove",
+    "hot pavement"
+   ],
+   "urg": "now",
+   "flags": [],
+   "do": [
+    "Gently flush the burn with cool water and cover it with a dressing that will not stick.",
+    "Go to a vet."
+   ],
+   "dont": [],
+   "know": [
+    "Fur can hide how bad a burn is.",
+    "The Merck Veterinary Manual says large or deep burns, chemical and electrical burns, and burns of the face or airway need care right away."
+   ],
+   "src": [
+    {
+     "t": "Merck Veterinary Manual: What to Do in a Dog or Cat Emergency",
+     "u": "https://merckvetmanual.com/special-pet-topics/emergencies/emergency-care-for-dogs-and-cats"
+    }
+   ]
+  },
+  {
+   "id": "cold",
+   "g": "Emergencies",
+   "title": "My dog is too cold (hypothermia or frostbite)",
+   "asks": [
+    "cold",
+    "too cold",
+    "hypothermia",
+    "freezing",
+    "frostbite",
+    "frozen",
+    "shivering",
+    "left outside",
+    "fell through ice",
+    "snow",
+    "ice"
+   ],
+   "urg": "now",
+   "flags": [],
+   "do": [
+    "If your dog is wet, dry it first. Then wrap warm, not hot, water bottles around its body.",
+    "Go to a vet."
+   ],
+   "dont": [
+    "Do not rub a frostbitten area, put snow on it, or use very hot water."
+   ],
+   "know": [
+    "Signs of hypothermia, from the Merck Veterinary Manual: a slow pulse, shallow breathing, confusion, collapse, and unconsciousness. Shivering is not a reliable sign.",
+    "For frostbite, Merck says to thaw the area slowly."
+   ],
+   "src": [
+    {
+     "t": "Merck Veterinary Manual: What to Do in a Dog or Cat Emergency",
+     "u": "https://merckvetmanual.com/special-pet-topics/emergencies/emergency-care-for-dogs-and-cats"
+    }
+   ]
+  },
+  {
+   "id": "move",
+   "g": "Emergencies",
+   "title": "How do I move or handle an injured dog?",
+   "asks": [
+    "injured",
+    "injury",
+    "accident",
+    "fell",
+    "fall",
+    "move injured dog",
+    "carry",
+    "transport",
+    "muzzle",
+    "bite me",
+    "bit me",
+    "back injury",
+    "spine",
+    "neck injury",
+    "impaled",
+    "stick stuck",
+    "stabbed",
+    "arrow",
+    "trauma",
+    "run over"
+   ],
+   "urg": "now",
+   "flags": [],
+   "do": [
+    "Call your vet first. The clinic can tell you what first aid to give and how to move your dog, and can get ready for you.",
+    "If an object is stuck in the skull, chest, or belly, leave it in and keep your dog from moving."
+   ],
+   "dont": [
+    "Never muzzle a dog with a chest injury or a short-nosed dog such as a Pug or Bulldog.",
+    "Never leave a muzzled dog alone.",
+    "Do not pull out an object stuck in the skull, chest, or belly."
+   ],
+   "know": [
+    "A dog in pain may bite or scratch, even its owner. The Merck Veterinary Manual says to protect yourself first.",
+    "A muzzle can be used when it is safe. Covering the head and eyes with a cloth can calm an animal.",
+    "Merck says to move an injured animal with as little motion of the head, neck, and spine as you can, on a flat, firm board, thick cardboard, or a folded blanket."
+   ],
+   "src": [
+    {
+     "t": "Merck Veterinary Manual: What to Do in a Dog or Cat Emergency",
+     "u": "https://merckvetmanual.com/special-pet-topics/emergencies/emergency-care-for-dogs-and-cats"
+    }
+   ]
+  },
+  {
+   "id": "constipation",
+   "g": "Common problems",
+   "title": "My dog is constipated",
+   "asks": [
+    "constipated",
+    "constipation",
+    "hard poop",
+    "hard stool",
+    "hasnt pooped",
+    "hasn't pooped",
+    "no poop",
+    "not pooping for days"
+   ],
+   "urg": "vet",
+   "flags": [
+    "Cannot pass stool at all",
+    "Obvious pain when trying"
+   ],
+   "do": [
+    "If your dog cannot pass stool at all, or is in pain trying, go to a vet now.",
+    "Otherwise call your vet. Do not give a laxative unless your vet tells you which one."
+   ],
+   "dont": [],
+   "know": [
+    "The Merck Veterinary Manual says mild constipation can often be treated with more fiber, water, no bones, and a short course of a laxative chosen by a vet. Severe cases need veterinary treatment.",
+    "The American Veterinary Medical Association lists being unable to pass stool, or obvious pain when trying, among the emergencies that need a vet right away."
+   ],
+   "src": [
+    {
+     "t": "Merck Veterinary Manual, dog owners: Disorders of the Stomach and Intestines in Dogs",
+     "u": "https://www.merckvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs"
+    },
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    }
+   ]
+  },
+  {
+   "id": "temp",
+   "g": "Common problems",
+   "title": "What is a normal temperature for a dog?",
+   "asks": [
+    "temperature",
+    "normal temperature",
+    "fever",
+    "thermometer",
+    "how hot",
+    "feels hot",
+    "feels warm",
+    "warm ears",
+    "hot nose",
+    "dry nose"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "If your dog seems ill, call your vet. Any concern about your dog's health is worth a call."
+   ],
+   "dont": [],
+   "know": [
+    "Cornell gives a dog's normal temperature as about 100.5 to 102.5 degrees Fahrenheit.",
+    "The Merck Veterinary Manual gives a normal rectal temperature of about 101.5 to 102 degrees Fahrenheit.",
+    "Cornell describes heatstroke as a temperature of 105 degrees or higher.",
+    "We have not yet opened a source that says what temperature counts as a fever, so we do not state one."
+   ],
+   "src": [
+    {
+     "t": "Cornell Riney Canine Health Center: Heatstroke, a medical emergency",
+     "u": "https://www.vet.cornell.edu/node/10096"
+    },
+    {
+     "t": "Merck Veterinary Manual: What to Do in a Dog or Cat Emergency",
+     "u": "https://merckvetmanual.com/special-pet-topics/emergencies/emergency-care-for-dogs-and-cats"
     }
    ]
   }
