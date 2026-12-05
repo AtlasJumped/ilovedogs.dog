@@ -120,8 +120,8 @@
   b.addEventListener('click', function () {
     var plain = { title: 'The dog collar colour code', text: text, url: url };
     if (navigator.share && window.fetch && window.File) {
-      fetch('/img/colour-code.png').then(function (r) { return r.blob(); }).then(function (blob) {
-        var f = new File([blob], 'dog-collar-colour-code.png', { type: 'image/png' });
+      fetch('/img/color-code.png?v=2').then(function (r) { return r.blob(); }).then(function (blob) {
+        var f = new File([blob], 'dog-color-code.png', { type: 'image/png' });
         var withImg = { title: plain.title, text: text + ' ' + url, files: [f] };
         if (navigator.canShare && navigator.canShare(withImg)) return navigator.share(withImg);
         return navigator.share(plain);
