@@ -16,7 +16,10 @@
   }).join('');
   var r = document.getElementById('sz'); if (!r) return;
   var dog = document.getElementById('dog'), out = document.getElementById('sz-out'), wolf = document.getElementById('wolf'), lbl = document.getElementById('dog-lbl');
-  var PX = 200 / 68; /* person is about 68 in tall, drawn 200 px */
+  var PX = 200 / 68; /* the person is drawn 200 px tall at 68 in; Dec 5 (Leo): a second slider sets the person's height, and both figures keep the same inches-to-pixels scale */
+  var me = document.getElementById('me'), mh = document.getElementById('me-h'), mo = document.getElementById('me-out'), youLbl = document.querySelector('#sz-svg .lbl');
+  function updMe() { if (!me || !mh) return; var h = +mh.value, k = h / 68; me.setAttribute('transform', 'translate(40,240) scale(' + k.toFixed(3) + ')'); if (mo) mo.textContent = Math.floor(h / 12) + ' ft ' + (h % 12) + ' in'; }
+  if (mh) { mh.addEventListener('input', updMe); updMe(); }
   function $(id) { return document.getElementById(id); }
   function upd() {
     var h = +r.value, isWolf = h > 36, s = SIZES[SIZES.length - 1];

@@ -8,7 +8,7 @@
 <meta property="og:title" content="ilovedogs.dog | Can I play with your dog?">
 <meta property="og:description" content="Free matching collar and leg-sleeve sets that tell everyone, at a glance, whether a dog is friendly and welcome to approach. Materials and shipping are on us.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="/css/site.css?v=6">
+<link rel="stylesheet" href="/css/site.css?v=7">
 <meta property="og:image" content="https://ilovedogs.dog/img/colour-code.png">
 <meta name="twitter:card" content="summary_large_image">
 </head>
@@ -177,12 +177,12 @@
 <section id="sizing">
   <div class="wrap">
     <h2>Find your dog's size</h2>
-    <p>Slide to about how tall your dog is at the shoulder.</p>
+    <p>Set how tall you are, then slide to about how tall your dog is at the shoulder. The picture shows the two of you side by side.</p>
     <div class="card sizer">
       <div class="stage" aria-hidden="true">
-        <svg viewBox="0 0 400 250" id="sz-svg">
+        <svg viewBox="0 -44 400 294" id="sz-svg">
           <line class="ground" x1="0" y1="240" x2="400" y2="240"/>
-          <g class="sil" transform="translate(40,240)">
+          <g class="sil" id="me" transform="translate(40,240)">
             <circle cx="20" cy="-188" r="12"/>
             <rect x="8" y="-174" width="24" height="76" rx="9"/>
             <rect x="-2" y="-170" width="9" height="62" rx="4" transform="rotate(8 3 -170)"/>
@@ -190,7 +190,7 @@
             <rect x="10" y="-102" width="9" height="102" rx="4"/>
             <rect x="21" y="-102" width="9" height="102" rx="4"/>
           </g>
-          <text class="lbl" x="30" y="30">You</text>
+          <text class="lbl" x="30" y="-24">You</text>
           <g id="dog" transform="translate(110,240) scale(0.5)">
             <g class="sil">
               <ellipse cx="75" cy="-72" rx="56" ry="23"/>
@@ -207,10 +207,12 @@
             <rect x="20" y="-104" width="26" height="9" rx="3" fill="#1e8a4c" transform="rotate(-12 33 -100)"/>
             <rect x="24" y="-44" width="17" height="15" rx="3" fill="#1e8a4c"/>
           </g>
-          <text class="lbl" id="dog-lbl" x="250" y="30"></text>
+          <text class="lbl" id="dog-lbl" x="250" y="-24"></text>
         </svg>
       </div>
-      <label for="sz">Shoulder height: <span id="sz-out">16 in</span></label>
+      <label for="me-h">How tall you are: <span id="me-out">5 ft 8 in</span></label>
+      <input type="range" id="me-h" min="54" max="82" step="1" value="68">
+      <label for="sz" style="margin-top:12px">Your dog's shoulder height: <span id="sz-out">16 in</span></label>
       <input type="range" id="sz" min="6" max="42" step="1" value="16" aria-describedby="sz-guide">
       <div class="wolf" id="wolf" hidden>Unfortunately, we haven't sized for dire wolves yet. Please let us play with yours, and we'll make one ourselves.</div>
       <div class="readout" id="sz-guide" aria-live="polite">
@@ -247,8 +249,14 @@
 <section id="free-sets">
   <div class="wrap">
     <h2>Reserve a free set for your city</h2>
-    <p>We don't mail sets one at a time. If one dog wore a green collar and nobody else did, nobody would know what it means, and that owner would give up. So we wait until a whole city is ready, then everyone gets their set on the same day.</p>
-    <p>A city is ready when both bars are full: enough dog owners have signed up (our goal is <b>1 in 5 dog owners</b>), and a volunteer team is ready to hand them out. We're aiming for spring 2027, but the meters decide, not a date.</p>
+    <p>We don't mail sets one at a time. If one dog wore a green collar and nobody else did, nobody would know what it means, and that owner would give up. A few people doing it will not work. When an entire city sees these colors on the same day, people catch on. So we wait until a whole city is ready, then everyone gets their set together.</p>
+    <p>A city is ready when both bars are full: enough dog owners have signed up (our goal is <b>1 in 5 dog owners</b>), and a volunteer team is ready to hand them out. Our target for the first city is National Dog Day, August 26, 2027. If a city fills up sooner, we may start sooner.</p>
+    <div class="card goal" id="goal">
+      <p class="eyebrow">Goal tracker</p>
+      <h3>First city on National Dog Day: August 26, 2027</h3>
+      <div class="goal-nums" id="goal-nums" aria-live="polite"><div><b>0</b><span>Sets made</span></div><div><b>0</b><span>Boxes ready to ship</span></div><div><b>0</b><span>Free sets reserved</span></div><div><b>0</b><span>Volunteers</span></div></div>
+      <p class="note">We are at the start, and we show the real numbers. National Dog Day is August 26 each year (<a href="https://www.nationaldogday.com/" target="_blank" rel="noopener">nationaldogday.com</a>).</p>
+    </div>
     <div class="cities" id="city-meters" aria-live="polite"><p class="note">Loading the city meters...</p></div>
     <p class="note" id="city-updated"></p>
     <p>Not in LA or DC? Reserve anyway and tell us your city. Every city with enough sign-ups gets its own meters.</p>
@@ -295,7 +303,7 @@
       <li><b>You reserve a set</b> for your city. It's free.</li>
       <li><b>Your city's meters fill up:</b> dog owners and volunteers.</li>
       <li><b>We make every set</b> for that city and pack each one sealed and labeled with its owner's name.</li>
-      <li><b>We ship one big box</b> to a public spot, like Santa Monica beach for Los Angeles, and you can follow it here.</li>
+      <li><b>We ship one big box,</b> or a few, to a public spot, like Santa Monica beach for Los Angeles, and you can follow it here.</li>
       <li><b>Drop day:</b> everyone picks up their set together, and the whole city sees the colors at once.</li>
       <li><b>Every walk teaches someone.</b> People see the colors, learn the code and pass it on.</li>
     </ol>
@@ -473,8 +481,8 @@
   </div>
 </section>
 </main>
-<script src="/js/sizer.js?v=1"></script>
-<script src="/js/cities.js?v=3"></script>
+<script src="/js/sizer.js?v=2"></script>
+<script src="/js/cities.js?v=4"></script>
 
 <footer>
   <div class="wrap">

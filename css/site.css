@@ -140,3 +140,10 @@ table.sz th,table.sz td{padding:7px 5px;border-bottom:1px solid var(--line);text
 /* Dec 5 (Leo, 14:19 recording): the two key initiatives under the hero buttons */
 .hero .keys{margin:16px 0 0;max-width:62ch;font-size:1rem;line-height:1.55}
 .hero .keys a{font-weight:700}
+
+/* Dec 5 (Leo, 14:19 recording): the Dog Day goal tracker */
+.goal{margin:14px 0}.goal h3{margin:0 0 10px}
+.goal-nums{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.goal-nums div{border:1px solid var(--line);border-radius:12px;padding:12px 10px;text-align:center;background:#fff}
+.goal-nums b{display:block;font-size:1.7rem;line-height:1.1}.goal-nums span{display:block;font-size:.86rem;margin-top:4px}
+@media (max-width:620px){.goal-nums{grid-template-columns:repeat(2,1fr)}}
