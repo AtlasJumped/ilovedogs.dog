@@ -122,3 +122,17 @@ table.sz th,table.sz td{padding:7px 5px;border-bottom:1px solid var(--line);text
 .cbar .note{margin:2px 0 0;font-size:.82rem}
 .video{aspect-ratio:16/9;border:2px dashed var(--line);border-radius:14px;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;color:var(--muted);background:var(--bg)}
 .mic{margin:6px 0}
+
+/* red with a white cross: keep away for medical reasons (Leo, 2026-12-05) */
+.signal .band.cross{position:relative;height:22px}
+.signal .band.cross::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:14px;transform:translate(-50%,-50%);background:linear-gradient(#fff,#fff) center/14px 4.4px no-repeat,linear-gradient(#fff,#fff) center/4.4px 14px no-repeat}
+@media (min-width:640px){#signals .grid.three{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){#signals .grid.three{grid-template-columns:repeat(4,1fr)}}
+
+/* sick dogs: signs picker */
+.sd-chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.sd-chip{min-height:44px;padding:0 14px;border-radius:999px;border:2px solid var(--line,#d8d8d8);background:transparent;color:inherit;font:inherit;font-weight:600;cursor:pointer}
+.sd-chip[aria-pressed=true]{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.sd-now{margin:10px 0;padding:12px 14px;border-radius:12px;border:2px solid var(--red);background:var(--red-bg)}
+.sd-now ul{margin:6px 0 0;padding-left:20px}.sd-now li{margin:4px 0}
+.sd-text{font-weight:600}

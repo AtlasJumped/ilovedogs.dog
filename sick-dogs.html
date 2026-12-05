@@ -8,14 +8,14 @@
 <meta property="og:title" content="When your dog is sick | ilovedogs.dog">
 <meta property="og:description" content="A plain-language source for dog owners: what blogs say, what the medical evidence says, what we think is probably going on, and where to check us. Not a substitute for your vet.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="/css/site.css?v=4">
+<link rel="stylesheet" href="/css/site.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
 <nav class="top" aria-label="Main">
   <a class="logo" href="/">ilovedogs<span>.dog</span></a>
-  <div class="links"><a href="/#signals">Colour code</a><a href="/#free-sets">Cities</a><a href="/food.html">Food</a><a href="/sick-dogs.html">Sick dogs</a><a href="/good-owners.html">Good owners</a><a href="/#volunteer">Volunteer</a></div>
+  <div class="links"><a href="/#signals">Color code</a><a href="/#free-sets">Cities</a><a href="/food.html">Food</a><a href="/sick-dogs.html">Sick dogs</a><a href="/good-owners.html">Good owners</a><a href="/#volunteer">Volunteer</a></div>
 </nav>
 </div>
 <main id="main">
@@ -26,6 +26,35 @@
     <p class="lead">We know people search the internet before they see a vet. So we want what they find to be good.</p>
   </div>
 </header>
+
+<section id="tell">
+  <div class="wrap">
+    <div class="card">
+      <h2>Tell us what is going on with your dog</h2>
+      <p>Turn on the microphone and say everything you are seeing, in your own words: what changed, when it started, what you have tried. You don't have to type.</p>
+      <p class="btn-row"><button type="button" class="btn" id="sd-mic">Turn on the microphone</button></p>
+      <p class="note" id="sd-mic-note">The microphone is the round button at the bottom right of your screen. Press it again when you are done.</p>
+    </div>
+  </div>
+</section>
+
+<section id="signs">
+  <div class="wrap">
+    <div class="card">
+      <h2>What are you seeing?</h2>
+      <p>Press everything that fits. We will show you when a sign means "go to a vet now," and build a list you can read to your vet.</p>
+      <div class="sd-chips" id="sd-chips" role="group" aria-label="Signs you are seeing"></div>
+      <div id="sd-now" class="sd-now" role="status" hidden></div>
+      <div id="sd-list" hidden>
+        <h3>Your list for the vet</h3>
+        <p id="sd-text" class="sd-text"></p>
+        <p class="btn-row"><button type="button" class="btn ghost" id="sd-copy">Copy my list</button></p>
+      </div>
+      <p class="note">The "go now" signs come from the American Veterinary Medical Association's <a href="https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx">list of emergencies that need immediate veterinary care</a>. Any concern about your dog's health is worth at least a call to your vet. This is information, not a diagnosis.</p>
+      <p><span class="st maybe">Coming</span> For each sign, a page on the conditions that can cause it, built from the medical evidence with every source linked. We will not list conditions here until they are sourced.</p>
+    </div>
+  </div>
+</section>
 
 <section>
   <div class="wrap">
@@ -58,10 +87,46 @@
 <footer>
   <div class="wrap">
     <p><b>ilovedogs.dog</b> is run by a very small team who wants to do good things for humanity.</p>
-    <p><a href="/">Home</a> · <a href="/#signals">Colour code</a> · <a href="/#free-sets">Cities</a> · <a href="/food.html">Food</a> · <a href="/sick-dogs.html">Sick dogs</a> · <a href="/good-owners.html">Good owners</a> · <a href="/#volunteer">Volunteer</a> · <a href="https://elevat.ing/">Our other sites</a></p>
+    <p><a href="/">Home</a> · <a href="/#signals">Color code</a> · <a href="/#free-sets">Cities</a> · <a href="/food.html">Food</a> · <a href="/sick-dogs.html">Sick dogs</a> · <a href="/good-owners.html">Good owners</a> · <a href="/#volunteer">Volunteer</a> · <a href="https://elevat.ing/">Our other sites</a></p>
   </div>
 </footer>
+<script>
+(function(){
+  var SIGNS=[
+    ["Not eating",""],
+    ["Not drinking","Go now if your dog has refused to drink for 24 hours or more."],
+    ["Vomiting","Go now if it is more than two times in 24 hours, or it comes with obvious illness or any other sign on this list."],
+    ["Diarrhea","Go now if it is more than two times in 24 hours, or it comes with obvious illness or any other sign on this list."],
+    ["Coughing or gagging","Go now if the coughing or gagging does not stop, or your dog is choking."],
+    ["Trouble breathing","Go now."],
+    ["Bleeding","Go now if the bleeding is severe or does not stop within five minutes, or there is blood from the nose, mouth, or rectum, in the urine, or coughed up."],
+    ["Cannot pee or poop","Go now if your dog cannot urinate or pass stool, or is clearly in pain when trying."],
+    ["Eye problem","Go now for any injury to an eye."],
+    ["Ate something bad","Go now if you know or suspect your dog ate something poisonous, such as antifreeze, xylitol, chocolate, or rodent poison."],
+    ["Seizure or staggering","Go now."],
+    ["Limping","Go now for a broken bone, severe lameness, or a leg your dog cannot move."],
+    ["In pain or very anxious","Go now if the pain or anxiety is obvious."],
+    ["Too hot","Go now for heat stress or heatstroke."],
+    ["Passed out","Go now."],
+    ["Very tired",""],
+    ["Scratching or licking a lot",""],
+    ["Drinking or peeing a lot",""],
+    ["Swollen belly",""],
+    ["Losing weight",""]
+  ];
+  var d=document, box=d.getElementById("sd-chips"), now=d.getElementById("sd-now"), list=d.getElementById("sd-list"), text=d.getElementById("sd-text"), on={};
+  function draw(){
+    var picked=SIGNS.filter(function(s){return on[s[0]]}), urgent=picked.filter(function(s){return s[1]});
+    now.textContent=""; now.hidden=!urgent.length;
+    if(urgent.length){ var h=d.createElement("b"); h.textContent="Some of these can be an emergency."; now.appendChild(h); var ul=d.createElement("ul"); urgent.forEach(function(s){var li=d.createElement("li"); li.textContent=s[0]+": "+s[1]; ul.appendChild(li)}); now.appendChild(ul); }
+    list.hidden=!picked.length; text.textContent=picked.length?"My dog has: "+picked.map(function(s){return s[0].toLowerCase()}).join(", ")+".":"";
+  }
+  SIGNS.forEach(function(s){ var b=d.createElement("button"); b.type="button"; b.className="sd-chip"; b.textContent=s[0]; b.setAttribute("aria-pressed","false"); b.addEventListener("click",function(){on[s[0]]=!on[s[0]]; b.setAttribute("aria-pressed",String(!!on[s[0]])); draw()}); box.appendChild(b); });
+  d.getElementById("sd-copy").addEventListener("click",function(){var b=this,t=text.textContent; function ok(){b.textContent="Copied"; setTimeout(function(){b.textContent="Copy my list"},1600)} try{navigator.clipboard.writeText(t).then(ok,function(){})}catch(e){}});
+  d.getElementById("sd-mic").addEventListener("click",function(){var m=d.getElementById("hmr-speak"), n=d.getElementById("sd-mic-note"); if(m){m.click()} else {n.textContent="The microphone is still loading. Give it a second, then press the round button at the bottom right of your screen."}});
+})();
+</script>
 <script src="/js/site.js?v=4"></script>
-<script src="https://hmrfamily.life/x/hmr-dock.js?v=6.10.2" data-site="ilovedogs.dog" data-tier="experiment" defer></script>
+<script src="https://hmrfamily.life/x/hmr-dock.js?v=6.11.2" data-site="ilovedogs.dog" data-tier="experiment" defer></script>
 </body>
 </html>
