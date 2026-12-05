@@ -8,7 +8,7 @@
 <meta property="og:title" content="When your dog is sick | ilovedogs.dog">
 <meta property="og:description" content="A plain-language source for dog owners: what blogs say, what the medical evidence says, what we think is probably going on, and where to check us. Not a substitute for your vet.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="/css/site.css?v=8">
+<link rel="stylesheet" href="/css/site.css?v=9">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -24,8 +24,35 @@
     <p class="eyebrow">Sick dogs</p>
     <h1>A place to come when your dog is sick</h1>
     <p class="lead">We know people search the internet before they see a vet. So we want what they find to be good.</p>
+    <p class="btn-row"><a class="btn" href="#ask">Ask about your dog</a></p>
   </div>
 </header>
+
+<section id="ask">
+  <div class="wrap">
+    <div class="card">
+      <h2>Ask about your dog</h2>
+      <p>Type or say what is going on, in your own words. We answer only from sources we have opened, and we link every one so you and your vet can check us.</p>
+      <form id="ask-form" class="ask-form">
+        <label for="ask-q">Your question</label>
+        <textarea id="ask-q" name="q" rows="2" placeholder="For example: my dog ate chocolate"></textarea>
+        <p class="btn-row"><button type="submit" class="btn">Get an answer</button></p>
+      </form>
+      <p class="note" id="ask-meta">Loading the answers.</p>
+      <div id="ask-out" class="ask-out" role="status" aria-live="polite" hidden></div>
+      <p class="note">If your dog is in danger, do not read. Go to a vet or emergency animal hospital now. This is information, not a diagnosis.</p>
+    </div>
+  </div>
+</section>
+
+<section id="browse">
+  <div class="wrap">
+    <div class="card">
+      <h2>Every answer we have so far</h2>
+      <div id="ask-topics"></div>
+    </div>
+  </div>
+</section>
 
 <section id="tell">
   <div class="wrap">
@@ -51,7 +78,7 @@
         <p class="btn-row"><button type="button" class="btn ghost" id="sd-copy">Copy my list</button></p>
       </div>
       <p class="note">The "go now" signs come from the American Veterinary Medical Association's <a href="https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx">list of emergencies that need immediate veterinary care</a>. Any concern about your dog's health is worth at least a call to your vet. This is information, not a diagnosis.</p>
-      <p><span class="st maybe">Coming</span> For each sign, a page on the conditions that can cause it, built from the medical evidence with every source linked. We will not list conditions here until they are sourced.</p>
+      <p><span class="st lead">Started</span> The first sourced answers are in <a href="#ask">Ask about your dog</a>, above. We add a condition only after we have opened its source.</p>
     </div>
   </div>
 </section>
@@ -68,7 +95,7 @@
         <li><b>Where to check us.</b> Every source, linked, so you and your vet can check our work.</li>
       </ol>
       <p>This is information, not a diagnosis. Take it to your vet, and if your dog is in danger, go now.</p>
-      <p><span class="st maybe">Coming</span> The first pages are being gathered.</p>
+      <p><span class="st lead">Started</span> The first answers, from veterinary and government sources, are live above. <span class="st maybe">Coming</span> What blogs say, and our reading of the two.</p>
     </div>
   </div>
 </section>
@@ -127,6 +154,7 @@
 })();
 </script>
 <script src="/js/site.js?v=6"></script>
+<script src="/js/answers.js?v=1"></script>
 <script src="https://hmrfamily.life/x/hmr-dock.js?v=6.12.2" data-site="ilovedogs.dog" data-tier="experiment" defer></script>
 </body>
 </html>

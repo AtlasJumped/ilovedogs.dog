@@ -1,0 +1,1186 @@
+{
+ "v": 1,
+ "updated": "2026-12-05",
+ "cards": [
+  {
+   "id": "chocolate",
+   "g": "Ate something",
+   "title": "My dog ate chocolate",
+   "asks": [
+    "chocolate",
+    "cocoa",
+    "cocoa powder",
+    "brownie",
+    "brownies",
+    "baking chocolate",
+    "dark chocolate",
+    "milk chocolate",
+    "white chocolate",
+    "coffee",
+    "coffee grounds",
+    "caffeine",
+    "espresso",
+    "energy drink",
+    "tea",
+    "candy"
+   ],
+   "urg": "call",
+   "flags": [],
+   "do": [
+    "Note what your dog ate, how much, and when. Keep the wrapper so you can say what kind of chocolate it was.",
+    "Call your vet or ASPCA Poison Control at (888) 426-4435. The line is open 24 hours a day, every day. A consultation fee may apply."
+   ],
+   "dont": [],
+   "know": [
+    "Chocolate, coffee, and caffeine contain substances called methylxanthines, which are harmful to dogs.",
+    "Signs can include vomiting, diarrhea, panting, heavy thirst and urination, hyperactivity, an abnormal heart rhythm, tremors, and seizures. It can be fatal.",
+    "The darker the chocolate, the higher the risk. White chocolate carries the least. Baking chocolate and cocoa powder carry the most.",
+    "The American Veterinary Medical Association lists a suspected poisoning among the emergencies that need a vet right away."
+   ],
+   "src": [
+    {
+     "t": "ASPCA Poison Control: people foods to avoid feeding your pets",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    },
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    },
+    {
+     "t": "ASPCA Poison Control",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control"
+    }
+   ]
+  },
+  {
+   "id": "xylitol",
+   "g": "Ate something",
+   "title": "My dog ate sugar-free gum or something with xylitol",
+   "asks": [
+    "xylitol",
+    "birch sugar",
+    "wood sugar",
+    "sugar free gum",
+    "sugarless gum",
+    "chewing gum",
+    "gum",
+    "breath mints",
+    "mints",
+    "sugar free candy",
+    "toothpaste",
+    "mouthwash",
+    "peanut butter",
+    "nut butter",
+    "chewable vitamins",
+    "cough syrup",
+    "sugar free",
+    "skinny ice cream"
+   ],
+   "urg": "now",
+   "flags": [],
+   "do": [
+    "The FDA says to call a vet, an emergency clinic, or an animal poison control center right away, and to take your dog to a vet or emergency animal hospital immediately.",
+    "Bring the package so the vet can read the label.",
+    "Check the label of any nut butter before you give it to your dog. Use only toothpaste made for pets."
+   ],
+   "dont": [],
+   "know": [
+    "Xylitol is a sweetener. Labels may also call it birch sugar or wood sugar.",
+    "The FDA lists it in sugar-free gum, breath mints, sugar-free candy, baked goods, cough syrup, chewable vitamins, mouthwash, toothpaste, some peanut and nut butters, over-the-counter medicines, dietary supplements, and sugar-free desserts.",
+    "Dogs absorb xylitol quickly, and it can trigger a strong release of insulin. Blood sugar can then fall fast and far. People do not react this way.",
+    "Signs: vomiting, then low energy, weakness, staggering, collapse, and seizures.",
+    "Low blood sugar can show within 10 to 60 minutes. Other serious effects, including liver damage, may not show for 12 to 24 hours, so a dog may need to be watched in a hospital."
+   ],
+   "src": [
+    {
+     "t": "U.S. Food and Drug Administration: Paws Off Xylitol; It's Dangerous for Dogs",
+     "u": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs"
+    },
+    {
+     "t": "ASPCA Poison Control: people foods to avoid feeding your pets",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    },
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    }
+   ]
+  },
+  {
+   "id": "grapes",
+   "g": "Ate something",
+   "title": "My dog ate grapes or raisins",
+   "asks": [
+    "grapes",
+    "grape",
+    "raisins",
+    "raisin",
+    "currants",
+    "trail mix",
+    "fruit cake",
+    "raisin bread"
+   ],
+   "urg": "call",
+   "flags": [],
+   "do": [
+    "Note what your dog ate, how much, and when.",
+    "Call your vet or ASPCA Poison Control at (888) 426-4435. The line is open 24 hours a day, every day. A consultation fee may apply."
+   ],
+   "dont": [],
+   "know": [
+    "ASPCA Poison Control says grapes and raisins can cause kidney damage in dogs.",
+    "Tartaric acid is the suspected cause. Dogs cannot process it.",
+    "We have not yet opened a source that gives a safe amount, so we do not state one."
+   ],
+   "src": [
+    {
+     "t": "ASPCA Poison Control: people foods to avoid feeding your pets",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    },
+    {
+     "t": "ASPCA Poison Control",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control"
+    }
+   ]
+  },
+  {
+   "id": "onion",
+   "g": "Ate something",
+   "title": "My dog ate onion, garlic, or chives",
+   "asks": [
+    "onion",
+    "onions",
+    "garlic",
+    "chives",
+    "leeks",
+    "shallots",
+    "scallions",
+    "onion powder",
+    "garlic powder",
+    "onion rings"
+   ],
+   "urg": "call",
+   "flags": [],
+   "do": [
+    "Note what your dog ate, how much, and when.",
+    "Call your vet or ASPCA Poison Control at (888) 426-4435. The line is open 24 hours a day, every day. A consultation fee may apply."
+   ],
+   "dont": [],
+   "know": [
+    "Onion, garlic, and chives can irritate the stomach and damage red blood cells, which can lead to anemia.",
+    "Cats are more sensitive, but dogs are also at risk. The risk depends on the amount."
+   ],
+   "src": [
+    {
+     "t": "ASPCA Poison Control: people foods to avoid feeding your pets",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    },
+    {
+     "t": "ASPCA Poison Control",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control"
+    }
+   ]
+  },
+  {
+   "id": "macadamia",
+   "g": "Ate something",
+   "title": "My dog ate macadamia nuts",
+   "asks": [
+    "macadamia",
+    "macadamia nuts",
+    "macadamias"
+   ],
+   "urg": "call",
+   "flags": [],
+   "do": [
+    "Note what your dog ate, how much, and when.",
+    "Call your vet or ASPCA Poison Control at (888) 426-4435. The line is open 24 hours a day, every day. A consultation fee may apply."
+   ],
+   "dont": [],
+   "know": [
+    "In dogs, macadamia nuts can cause weakness, loss of coordination, low mood, vomiting, tremors, and a high body temperature.",
+    "Signs usually start within 12 hours. ASPCA Poison Control says recovery is expected within 24 to 72 hours."
+   ],
+   "src": [
+    {
+     "t": "ASPCA Poison Control: people foods to avoid feeding your pets",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    },
+    {
+     "t": "ASPCA Poison Control",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control"
+    }
+   ]
+  },
+  {
+   "id": "nuts",
+   "g": "Ate something",
+   "title": "My dog ate nuts (almonds, pecans, walnuts)",
+   "asks": [
+    "almonds",
+    "pecans",
+    "walnuts",
+    "nuts",
+    "mixed nuts",
+    "fatty",
+    "greasy"
+   ],
+   "urg": "call",
+   "flags": [],
+   "do": [
+    "Note what your dog ate, how much, and when.",
+    "Call your vet or ASPCA Poison Control at (888) 426-4435. The line is open 24 hours a day, every day. A consultation fee may apply."
+   ],
+   "dont": [],
+   "know": [
+    "Almonds, pecans, and walnuts are high in fat. That can cause vomiting and diarrhea, and possibly pancreatitis.",
+    "Macadamia nuts are a separate and more serious problem for dogs."
+   ],
+   "src": [
+    {
+     "t": "ASPCA Poison Control: people foods to avoid feeding your pets",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    },
+    {
+     "t": "ASPCA Poison Control",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control"
+    }
+   ]
+  },
+  {
+   "id": "alcohol",
+   "g": "Ate something",
+   "title": "My dog drank alcohol or ate raw bread dough",
+   "asks": [
+    "alcohol",
+    "beer",
+    "wine",
+    "liquor",
+    "vodka",
+    "whiskey",
+    "cocktail",
+    "drunk",
+    "bread dough",
+    "raw dough",
+    "yeast dough",
+    "pizza dough",
+    "yeast"
+   ],
+   "urg": "now",
+   "flags": [],
+   "do": [
+    "ASPCA Poison Control says to get veterinary care promptly.",
+    "Note what your dog ate, how much, and when.",
+    "Call your vet or ASPCA Poison Control at (888) 426-4435. The line is open 24 hours a day, every day. A consultation fee may apply."
+   ],
+   "dont": [],
+   "know": [
+    "Alcohol can cause vomiting, diarrhea, weakness, and trouble breathing, and it can get worse from there. It is absorbed quickly.",
+    "Raw yeast dough can rise in the stomach. The gas can cause painful bloating, and the stomach may twist. The dough also makes alcohol in the stomach."
+   ],
+   "src": [
+    {
+     "t": "ASPCA Poison Control: people foods to avoid feeding your pets",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    },
+    {
+     "t": "ASPCA Poison Control",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control"
+    }
+   ]
+  },
+  {
+   "id": "salt",
+   "g": "Ate something",
+   "title": "My dog ate a lot of salt or salty food",
+   "asks": [
+    "salt",
+    "salty",
+    "salty snacks",
+    "chips",
+    "pretzels",
+    "playdough",
+    "seawater",
+    "seawater",
+    "saltwater",
+    "ocean water",
+    "de-icing salt"
+   ],
+   "urg": "call",
+   "flags": [],
+   "do": [
+    "Note what your dog ate, how much, and when.",
+    "Call your vet or ASPCA Poison Control at (888) 426-4435. The line is open 24 hours a day, every day. A consultation fee may apply."
+   ],
+   "dont": [],
+   "know": [
+    "Too much salt causes heavy thirst and urination, and it can upset the balance of salts in the blood.",
+    "Signs include vomiting, diarrhea, low mood, tremors, and seizures. It can be fatal."
+   ],
+   "src": [
+    {
+     "t": "ASPCA Poison Control: people foods to avoid feeding your pets",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    },
+    {
+     "t": "ASPCA Poison Control",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control"
+    }
+   ]
+  },
+  {
+   "id": "dairy",
+   "g": "Ate something",
+   "title": "Can my dog have milk, cheese, or ice cream?",
+   "asks": [
+    "milk",
+    "cheese",
+    "dairy",
+    "ice cream",
+    "yogurt",
+    "lactose",
+    "cream",
+    "butter"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Check the label of sugar-free ice cream and desserts for xylitol, which is dangerous for dogs."
+   ],
+   "dont": [],
+   "know": [
+    "Dogs do not make much lactase, the enzyme that breaks down the sugar in milk.",
+    "Milk and other dairy foods can cause diarrhea or other stomach upset."
+   ],
+   "src": [
+    {
+     "t": "ASPCA Poison Control: people foods to avoid feeding your pets",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    },
+    {
+     "t": "U.S. Food and Drug Administration: Paws Off Xylitol; It's Dangerous for Dogs",
+     "u": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs"
+    }
+   ]
+  },
+  {
+   "id": "avocado",
+   "g": "Ate something",
+   "title": "My dog ate avocado",
+   "asks": [
+    "avocado",
+    "guacamole",
+    "avocado pit"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "If you are worried, call your vet. Any concern about your dog's health is worth a call."
+   ],
+   "dont": [],
+   "know": [
+    "ASPCA Poison Control describes avocado as mainly a problem for birds, rabbits, donkeys, horses, and animals such as sheep and goats.",
+    "That page does not list dogs among the animals most at risk.",
+    "We have not yet opened a source about a swallowed avocado pit, so we say nothing about it here."
+   ],
+   "src": [
+    {
+     "t": "ASPCA Poison Control: people foods to avoid feeding your pets",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    },
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    }
+   ]
+  },
+  {
+   "id": "citrus",
+   "g": "Ate something",
+   "title": "My dog ate an orange, lemon, or other citrus",
+   "asks": [
+    "orange",
+    "oranges",
+    "lemon",
+    "lemons",
+    "lime",
+    "limes",
+    "grapefruit",
+    "citrus",
+    "orange peel",
+    "lemon peel"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "If your dog ate a large amount or seems unwell, call your vet."
+   ],
+   "dont": [],
+   "know": [
+    "The stems, leaves, peels, fruit, and seeds of citrus plants contain citric acid and essential oils.",
+    "In large amounts these can cause irritation and possibly low mood. A small amount of the fruit usually causes only a minor upset stomach."
+   ],
+   "src": [
+    {
+     "t": "ASPCA Poison Control: people foods to avoid feeding your pets",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    }
+   ]
+  },
+  {
+   "id": "coconut",
+   "g": "Ate something",
+   "title": "Can my dog have coconut or coconut oil?",
+   "asks": [
+    "coconut",
+    "coconut oil",
+    "coconut milk",
+    "coconut water"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [],
+   "dont": [],
+   "know": [
+    "ASPCA Poison Control says small amounts of coconut and coconut oil are unlikely to cause serious harm.",
+    "The flesh and milk of fresh coconut can cause an upset stomach, loose stools, or diarrhea."
+   ],
+   "src": [
+    {
+     "t": "ASPCA Poison Control: people foods to avoid feeding your pets",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    }
+   ]
+  },
+  {
+   "id": "rawfood",
+   "g": "Ate something",
+   "title": "Are raw meat, raw eggs, and bones safe for my dog?",
+   "asks": [
+    "raw meat",
+    "raw chicken",
+    "raw egg",
+    "raw eggs",
+    "bones",
+    "bone",
+    "raw bones",
+    "raw diet",
+    "salmonella",
+    "e coli"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "If your dog swallowed a bone and is gagging, vomiting, or in pain, call your vet now."
+   ],
+   "dont": [],
+   "know": [
+    "Raw meat and raw eggs can carry bacteria such as Salmonella and E. coli, which can affect both pets and people.",
+    "Raw eggs contain an enzyme that can get in the way of absorbing a vitamin, which can lead to skin and coat problems.",
+    "Bones can injure or block the digestive tract, and that sometimes needs surgery."
+   ],
+   "src": [
+    {
+     "t": "ASPCA Poison Control: people foods to avoid feeding your pets",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    }
+   ]
+  },
+  {
+   "id": "foods",
+   "g": "Ate something",
+   "title": "Which people foods are bad for dogs?",
+   "asks": [
+    "people food",
+    "human food",
+    "table scraps",
+    "foods to avoid",
+    "toxic foods",
+    "bad foods",
+    "what can dogs not eat",
+    "poisonous foods",
+    "dangerous foods",
+    "what foods"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "If you think your dog ate one of these, note how much, then call your vet or ASPCA Poison Control at (888) 426-4435."
+   ],
+   "dont": [],
+   "know": [
+    "ASPCA Poison Control's list of foods to avoid includes alcohol, raw yeast dough, chocolate, coffee and caffeine, grapes and raisins, macadamia nuts, onions, garlic, chives, xylitol, and too much salt.",
+    "It also lists milk and dairy, fatty nuts, coconut, citrus, and raw meat, eggs, and bones as foods that can cause problems.",
+    "We have a page for each of these. Ask about any one by name."
+   ],
+   "src": [
+    {
+     "t": "ASPCA Poison Control: people foods to avoid feeding your pets",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    },
+    {
+     "t": "ASPCA Poison Control",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control"
+    }
+   ]
+  },
+  {
+   "id": "poison",
+   "g": "Ate something",
+   "title": "My dog ate something poisonous (antifreeze, rat poison, or I am not sure)",
+   "asks": [
+    "poison",
+    "poisoned",
+    "poisonous",
+    "toxic",
+    "antifreeze",
+    "rat poison",
+    "mouse poison",
+    "rodent poison",
+    "rodenticide",
+    "ate something",
+    "ate something bad",
+    "swallowed",
+    "got into",
+    "pills",
+    "medicine",
+    "medication",
+    "ibuprofen",
+    "tylenol",
+    "advil",
+    "cleaner",
+    "bleach",
+    "weed killer",
+    "slug bait",
+    "fertilizer",
+    "plant"
+   ],
+   "urg": "now",
+   "flags": [],
+   "do": [
+    "Go to a vet or emergency animal hospital now, or call on the way.",
+    "ASPCA Poison Control: (888) 426-4435, open 24 hours a day, every day. A consultation fee may apply.",
+    "Bring the package or a photo of the label, and note how much is missing and when it happened."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Medical Association lists a known or suspected poisoning, such as antifreeze, xylitol, chocolate, or rodent poison, among the emergencies that need a vet right away.",
+    "We do not yet have a sourced page for every poison. Poison control can tell you what to do for the exact product."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    },
+    {
+     "t": "ASPCA Poison Control",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control"
+    }
+   ]
+  },
+  {
+   "id": "poisonline",
+   "g": "Ate something",
+   "title": "Who do I call if my dog ate something poisonous?",
+   "asks": [
+    "poison control",
+    "poison hotline",
+    "poison helpline",
+    "phone number",
+    "who do i call",
+    "aspca number",
+    "hotline",
+    "animal poison control"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Have ready: what your dog ate, how much, when, and your dog's weight."
+   ],
+   "dont": [],
+   "know": [
+    "ASPCA Poison Control answers calls about animal poisonings at (888) 426-4435.",
+    "The line is open 24 hours a day, 365 days a year.",
+    "A one-time consultation fee may apply. The ASPCA page we opened does not state the amount."
+   ],
+   "src": [
+    {
+     "t": "ASPCA Poison Control",
+     "u": "https://www.aspca.org/pet-care/aspca-poison-control"
+    }
+   ]
+  },
+  {
+   "id": "bloat",
+   "g": "Emergencies",
+   "title": "My dog's belly is swollen and it is trying to vomit but nothing comes up (bloat)",
+   "asks": [
+    "bloat",
+    "bloated",
+    "gdv",
+    "twisted stomach",
+    "stomach twisted",
+    "swollen belly",
+    "swollen stomach",
+    "hard belly",
+    "big belly",
+    "retching",
+    "dry heaving",
+    "dry heave",
+    "trying to vomit nothing comes up",
+    "unproductive vomiting",
+    "gastric torsion",
+    "stomach flipped"
+   ],
+   "urg": "now",
+   "flags": [
+    "Trying to vomit with nothing coming up",
+    "A swollen, tight, or painful belly",
+    "Pale gums, weakness, or collapse"
+   ],
+   "do": [
+    "Go to a vet or emergency animal hospital now. Cornell says this needs immediate medical and surgical treatment."
+   ],
+   "dont": [
+    "Do not wait to see if it passes."
+   ],
+   "know": [
+    "Bloat, or gastric dilatation volvulus (GDV), is sudden and life-threatening. The stomach fills with gas, fluid, or food, swells, and twists on itself.",
+    "Signs: retching or trying to vomit with nothing coming up, heavy drooling, panting, a swollen or painful belly, restlessness or pacing, pale gums, weakness or collapse, and a \"praying\" pose with the front legs stretched forward and the chest low.",
+    "Without treatment it is fatal. With medical and surgical care, Cornell reports survival of over 80 percent, depending on how severe it is and how fast care starts.",
+    "Large, deep-chested dogs are most at risk, though it can happen in any dog. Cornell names Great Danes, Saint Bernards, Weimaraners, Irish Setters, Standard Poodles, Basset Hounds, and Doberman Pinschers.",
+    "Other risk factors Cornell lists: a parent or sibling who had it, eating fast, one large meal a day, older age, a nervous temperament, a raised food bowl, and exercise soon after eating.",
+    "Prevention Cornell describes: two or more smaller meals a day, less activity after meals, no raised bowl, and for at-risk breeds a surgery called gastropexy that fixes the stomach in place."
+   ],
+   "src": [
+    {
+     "t": "Cornell Riney Canine Health Center: gastric dilatation volvulus (GDV) or bloat",
+     "u": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/gastric-dilatation-volvulus-gdv-or-bloat"
+    }
+   ]
+  },
+  {
+   "id": "heat",
+   "g": "Emergencies",
+   "title": "My dog is overheated (heatstroke)",
+   "asks": [
+    "heatstroke",
+    "heat stroke",
+    "overheated",
+    "overheating",
+    "too hot",
+    "heat exhaustion",
+    "heat stress",
+    "panting heavily",
+    "heavy panting",
+    "heat"
+   ],
+   "urg": "now",
+   "flags": [
+    "Collapse, confusion, or a seizure",
+    "Vomiting or bloody diarrhea after being in the heat"
+   ],
+   "do": [
+    "Start cooling your dog right away by wetting it with cool water.",
+    "Drive to a vet now. On the way, put your dog in front of the car's air conditioning.",
+    "The American Veterinary Medical Association lists heat stress and heatstroke among the emergencies that need a vet right away."
+   ],
+   "dont": [],
+   "know": [
+    "Heatstroke is life-threatening. The body gets too hot to cool itself, which can badly damage organs.",
+    "Cornell gives a dog's normal temperature as about 100.5 to 102.5 degrees Fahrenheit, and heatstroke as 105 degrees or higher.",
+    "Signs: heavy panting, drooling, vomiting, bloody diarrhea, weakness, confusion, seizures, and collapse.",
+    "Higher risk: short-muzzled breeds such as Pugs and Bulldogs, older dogs, overweight dogs, dogs with thick or dark coats, and dogs with breathing or heart problems.",
+    "Cornell says many dogs do not survive heatstroke. Early recognition and treatment improve the odds.",
+    "Prevention: never leave a dog alone in a car, skip hard exercise in hot and humid weather, give shade and water, and avoid walks in the hottest part of the day."
+   ],
+   "src": [
+    {
+     "t": "Cornell Riney Canine Health Center: Heatstroke, a medical emergency",
+     "u": "https://www.vet.cornell.edu/node/10096"
+    },
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    }
+   ]
+  },
+  {
+   "id": "vomit",
+   "g": "Emergencies",
+   "title": "My dog is vomiting. When is it an emergency?",
+   "asks": [
+    "vomiting",
+    "vomit",
+    "throwing up",
+    "threw up",
+    "puking",
+    "puke",
+    "barfing",
+    "sick to stomach",
+    "nausea",
+    "keeps vomiting",
+    "vomited"
+   ],
+   "urg": "watch",
+   "flags": [
+    "More than two times in 24 hours",
+    "Vomiting with obvious illness or another emergency sign",
+    "Trying to vomit with nothing coming up"
+   ],
+   "do": [
+    "If it is more than two times in 24 hours, or your dog seems ill, go to a vet now.",
+    "If you think your dog ate something poisonous, treat it as a poisoning and call now.",
+    "Any concern about your dog's health is worth at least a call to your vet."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Medical Association counts vomiting as an emergency when it happens more than two times in 24 hours, or when it comes with obvious illness or with any other emergency sign.",
+    "Trying to vomit with nothing coming up, with a swollen belly, can be bloat. That is an emergency.",
+    "We have not yet opened sources on the causes of vomiting, so we do not list them here."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    },
+    {
+     "t": "Cornell Riney Canine Health Center: gastric dilatation volvulus (GDV) or bloat",
+     "u": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/gastric-dilatation-volvulus-gdv-or-bloat"
+    }
+   ]
+  },
+  {
+   "id": "diarrhea",
+   "g": "Emergencies",
+   "title": "My dog has diarrhea. When is it an emergency?",
+   "asks": [
+    "diarrhea",
+    "diarrhoea",
+    "loose stool",
+    "runny poop",
+    "the runs",
+    "watery poop",
+    "bloody diarrhea",
+    "bloody stool",
+    "blood in poop",
+    "soft stool"
+   ],
+   "urg": "watch",
+   "flags": [
+    "More than two times in 24 hours",
+    "Blood from the rectum",
+    "Diarrhea with obvious illness or another emergency sign"
+   ],
+   "do": [
+    "If it is more than two times in 24 hours, there is blood, or your dog seems ill, go to a vet now.",
+    "Any concern about your dog's health is worth at least a call to your vet."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Medical Association counts diarrhea as an emergency when it happens more than two times in 24 hours, or when it comes with obvious illness or with any other emergency sign.",
+    "Blood from the rectum is on the same emergency list.",
+    "We have not yet opened sources on the causes of diarrhea, so we do not list them here."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    }
+   ]
+  },
+  {
+   "id": "drink",
+   "g": "Emergencies",
+   "title": "My dog will not drink water",
+   "asks": [
+    "not drinking",
+    "wont drink",
+    "won't drink",
+    "refuses water",
+    "not drinking water",
+    "stopped drinking",
+    "dehydrated",
+    "dehydration"
+   ],
+   "urg": "watch",
+   "flags": [
+    "No drinking for 24 hours or more"
+   ],
+   "do": [
+    "If your dog has not had a drink in 24 hours or more, go to a vet now.",
+    "Before then, any concern is worth a call to your vet."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Medical Association lists refusing to drink for 24 hours or more among the emergencies that need a vet right away."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    }
+   ]
+  },
+  {
+   "id": "breathing",
+   "g": "Emergencies",
+   "title": "My dog is choking, cannot breathe, or will not stop coughing",
+   "asks": [
+    "choking",
+    "choke",
+    "cant breathe",
+    "can't breathe",
+    "cannot breathe",
+    "trouble breathing",
+    "difficulty breathing",
+    "struggling to breathe",
+    "gasping",
+    "wheezing",
+    "gagging",
+    "wont stop coughing",
+    "nonstop coughing",
+    "coughing",
+    "blue gums",
+    "blue tongue",
+    "labored breathing"
+   ],
+   "urg": "now",
+   "flags": [],
+   "do": [
+    "Go to a vet or emergency animal hospital now."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Medical Association lists choking, trouble breathing, and nonstop coughing or gagging among the emergencies that need a vet right away."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    }
+   ]
+  },
+  {
+   "id": "bleeding",
+   "g": "Emergencies",
+   "title": "My dog is bleeding",
+   "asks": [
+    "bleeding",
+    "blood",
+    "bleed",
+    "cut",
+    "wound",
+    "gash",
+    "nosebleed",
+    "nose bleed",
+    "coughing up blood",
+    "blood in urine",
+    "blood in pee",
+    "bleeding from mouth",
+    "bleeding from rectum",
+    "wont stop bleeding",
+    "bitten",
+    "dog bite"
+   ],
+   "urg": "now",
+   "flags": [
+    "Severe bleeding, or bleeding that does not stop within 5 minutes",
+    "Blood from the nose, mouth, or rectum",
+    "Coughing up blood, or blood in the urine"
+   ],
+   "do": [
+    "If any of those fit, go to a vet or emergency animal hospital now."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Medical Association lists these among the emergencies that need a vet right away: severe bleeding, bleeding that does not stop within 5 minutes, bleeding from the nose, mouth, or rectum, coughing up blood, and blood in the urine."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    }
+   ]
+  },
+  {
+   "id": "pee",
+   "g": "Emergencies",
+   "title": "My dog cannot pee or poop, or is straining",
+   "asks": [
+    "cant pee",
+    "can't pee",
+    "cannot pee",
+    "cant poop",
+    "can't poop",
+    "cannot poop",
+    "straining",
+    "straining to pee",
+    "straining to poop",
+    "constipated",
+    "constipation",
+    "not peeing",
+    "not pooping",
+    "cant urinate",
+    "cannot urinate",
+    "blocked",
+    "crying when peeing"
+   ],
+   "urg": "now",
+   "flags": [],
+   "do": [
+    "Go to a vet or emergency animal hospital now."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Medical Association lists being unable to urinate or pass stool, or showing obvious pain when trying, among the emergencies that need a vet right away."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    }
+   ]
+  },
+  {
+   "id": "eye",
+   "g": "Emergencies",
+   "title": "My dog hurt its eye",
+   "asks": [
+    "eye",
+    "eyes",
+    "eye injury",
+    "hurt eye",
+    "scratched eye",
+    "squinting",
+    "eye swollen",
+    "something in eye",
+    "poked eye",
+    "red eye"
+   ],
+   "urg": "now",
+   "flags": [],
+   "do": [
+    "For an eye injury, go to a vet now."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Medical Association lists any injury to an eye among the emergencies that need a vet right away.",
+    "We have not yet opened sources on other eye problems, such as redness or discharge without an injury."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    }
+   ]
+  },
+  {
+   "id": "seizure",
+   "g": "Emergencies",
+   "title": "My dog is having a seizure or is staggering",
+   "asks": [
+    "seizure",
+    "seizures",
+    "seizing",
+    "convulsions",
+    "convulsing",
+    "shaking uncontrollably",
+    "staggering",
+    "stumbling",
+    "wobbly",
+    "cant walk straight",
+    "can't walk straight",
+    "falling over",
+    "lost balance",
+    "twitching"
+   ],
+   "urg": "now",
+   "flags": [],
+   "do": [
+    "Go to a vet or emergency animal hospital now.",
+    "If your dog could have eaten something, tell the vet what and when."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Medical Association lists seizures and staggering among the emergencies that need a vet right away.",
+    "Staggering or seizures can also follow some poisonings, including xylitol, and heatstroke."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    },
+    {
+     "t": "U.S. Food and Drug Administration: Paws Off Xylitol; It's Dangerous for Dogs",
+     "u": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs"
+    },
+    {
+     "t": "Cornell Riney Canine Health Center: Heatstroke, a medical emergency",
+     "u": "https://www.vet.cornell.edu/node/10096"
+    }
+   ]
+  },
+  {
+   "id": "limp",
+   "g": "Emergencies",
+   "title": "My dog is limping or may have a broken bone",
+   "asks": [
+    "limping",
+    "limp",
+    "lame",
+    "lameness",
+    "broken leg",
+    "broken bone",
+    "fracture",
+    "cant move leg",
+    "can't move leg",
+    "wont put weight",
+    "won't put weight",
+    "holding up paw",
+    "dragging leg",
+    "hurt leg",
+    "hurt paw"
+   ],
+   "urg": "watch",
+   "flags": [
+    "A broken bone",
+    "Severe lameness",
+    "A leg your dog cannot move"
+   ],
+   "do": [
+    "For a broken bone, severe lameness, or a leg your dog cannot move, go to a vet now.",
+    "For a milder limp, call your vet."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Medical Association lists broken bones, severe lameness, and a leg the dog cannot move among the emergencies that need a vet right away.",
+    "We have not yet opened sources on the causes of milder limping, so we do not list them here."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    }
+   ]
+  },
+  {
+   "id": "pain",
+   "g": "Emergencies",
+   "title": "My dog is in pain or extremely anxious",
+   "asks": [
+    "pain",
+    "in pain",
+    "hurting",
+    "crying",
+    "whining",
+    "yelping",
+    "whimpering",
+    "anxious",
+    "panicking",
+    "shaking",
+    "trembling",
+    "restless",
+    "pacing"
+   ],
+   "urg": "now",
+   "flags": [],
+   "do": [
+    "If the pain or anxiety is obvious, go to a vet now."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Medical Association lists obvious pain and extreme anxiety among the emergencies that need a vet right away.",
+    "Restlessness and pacing with a swollen belly or retching can be bloat."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    },
+    {
+     "t": "Cornell Riney Canine Health Center: gastric dilatation volvulus (GDV) or bloat",
+     "u": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/gastric-dilatation-volvulus-gdv-or-bloat"
+    }
+   ]
+  },
+  {
+   "id": "collapse",
+   "g": "Emergencies",
+   "title": "My dog collapsed or passed out",
+   "asks": [
+    "collapsed",
+    "collapse",
+    "passed out",
+    "unconscious",
+    "fainted",
+    "unresponsive",
+    "wont wake up",
+    "won't wake up",
+    "not responding",
+    "pale gums"
+   ],
+   "urg": "now",
+   "flags": [],
+   "do": [
+    "Go to a vet or emergency animal hospital now."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Medical Association lists unconsciousness among the emergencies that need a vet right away.",
+    "Collapse is also a sign of bloat, heatstroke, and xylitol poisoning."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    },
+    {
+     "t": "Cornell Riney Canine Health Center: gastric dilatation volvulus (GDV) or bloat",
+     "u": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/gastric-dilatation-volvulus-gdv-or-bloat"
+    },
+    {
+     "t": "Cornell Riney Canine Health Center: Heatstroke, a medical emergency",
+     "u": "https://www.vet.cornell.edu/node/10096"
+    },
+    {
+     "t": "U.S. Food and Drug Administration: Paws Off Xylitol; It's Dangerous for Dogs",
+     "u": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs"
+    }
+   ]
+  },
+  {
+   "id": "emergency",
+   "g": "Emergencies",
+   "title": "How do I know if it is an emergency?",
+   "asks": [
+    "emergency",
+    "is it an emergency",
+    "should i go to the vet",
+    "do i need a vet",
+    "when to go to the vet",
+    "emergency vet",
+    "urgent",
+    "is this serious",
+    "how serious"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "If any of those fit, go to a vet or emergency animal hospital now.",
+    "If you are not sure, call your vet."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Medical Association lists these as needing a vet right away: severe bleeding or bleeding that does not stop within 5 minutes; choking, trouble breathing, or nonstop coughing or gagging; blood from the nose, mouth, or rectum, coughed up, or in the urine; being unable to urinate or pass stool, or pain when trying; an eye injury; a known or suspected poisoning; seizures or staggering; a broken bone, severe lameness, or a leg that cannot move; obvious pain or extreme anxiety; heat stress or heatstroke; vomiting or diarrhea more than two times in 24 hours, or with obvious illness; no drinking for 24 hours or more; and unconsciousness.",
+    "The same page says any concern about your pet's health is worth at least a call to your vet."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    }
+   ]
+  }
+ ]
+}
