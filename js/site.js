@@ -79,7 +79,7 @@
     });
     var again = document.querySelectorAll('[data-open-gate]');
     for (var i = 0; i < again.length; i++) again[i].addEventListener('click', function (e) { e.preventDefault(); openGate(); });
-    if (!get(SEEN) && !/[?&]nogate\b/.test(location.search)) setTimeout(openGate, 600);
+    /* Leo, Dec 5: no pop-up on arrival. Visitors go straight to the site. */
   }
 
   /* ---- other forms: data-send="subject" ---- */
