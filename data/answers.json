@@ -1,5 +1,5 @@
 {
- "v": 3,
+ "v": 4,
  "updated": "2026-12-05",
  "cards": [
   {
@@ -1809,6 +1809,469 @@
     {
      "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
      "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    }
+   ]
+  },
+  {
+   "id": "vaccines",
+   "g": "Staying healthy",
+   "title": "Which vaccines every dog needs",
+   "asks": [
+    "core vaccines",
+    "which vaccines",
+    "what vaccines",
+    "what shots",
+    "which shots",
+    "vaccination",
+    "vaccine",
+    "dog shots",
+    "distemper",
+    "parvo",
+    "parvovirus",
+    "adenovirus",
+    "rabies vaccine",
+    "rabies shot",
+    "leptospirosis vaccine",
+    "lepto vaccine",
+    "lepto shot",
+    "does my dog need vaccines",
+    "does my dog need shots",
+    "need a rabies shot"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Ask your vet which vaccines fit where you live and how your dog lives.",
+    "Keep your dog's vaccine record and bring it to every visit."
+   ],
+   "dont": [],
+   "know": [
+    "The World Small Animal Veterinary Association (WSAVA) lists three core vaccines for dogs everywhere: distemper, adenovirus, and parvovirus.",
+    "Where rabies occurs, WSAVA counts the rabies vaccine as core too, even if no law requires it.",
+    "Where leptospirosis is common, the local types are known, and suitable vaccines exist, WSAVA says that vaccine should be considered core as well.",
+    "Rabies vaccine laws differ by place. We have not opened a source on local laws, so ask your vet or local animal control."
+   ],
+   "src": [
+    {
+     "t": "World Small Animal Veterinary Association: 2024 Guidelines for the Vaccination of Dogs and Cats",
+     "u": "https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf"
+    }
+   ]
+  },
+  {
+   "id": "puppyshots",
+   "g": "Staying healthy",
+   "title": "Puppy vaccine schedule",
+   "asks": [
+    "puppy shots",
+    "puppy vaccines",
+    "puppy vaccine schedule",
+    "puppy vaccination",
+    "puppy vaccinations",
+    "first shots",
+    "when do puppies get shots",
+    "puppy booster",
+    "how many shots does a puppy need",
+    "16 weeks",
+    "shots does my puppy need",
+    "shots does a puppy need",
+    "vaccines does my puppy need",
+    "puppies get their shots",
+    "puppies get shots",
+    "puppy get shots",
+    "puppy need shots",
+    "shots for puppies",
+    "shots for my puppy",
+    "shots for a puppy",
+    "vaccines for puppies",
+    "vaccines for my puppy",
+    "vaccinate my puppy",
+    "vaccinate a puppy",
+    "puppy vaccinated"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Plan the series with your vet and write down every date.",
+    "Ask your vet when your puppy can safely meet other dogs."
+   ],
+   "dont": [],
+   "know": [
+    "WSAVA's 2024 guidelines say puppies should get several doses of the core vaccines, 2 to 4 weeks apart, with the last dose at 16 weeks of age or older.",
+    "A further dose is advised at or after 26 weeks of age (about 6 months).",
+    "If a puppy can only get one core dose, WSAVA says to give it at 16 weeks or older.",
+    "In shelters, where money allows, WSAVA says puppies should be vaccinated every 2 to 3 weeks from 4 weeks of age until 5 months.",
+    "The part of the guidelines we read does not give a first-dose age for pet puppies. Your vet will set it."
+   ],
+   "src": [
+    {
+     "t": "World Small Animal Veterinary Association: 2024 Guidelines for the Vaccination of Dogs and Cats",
+     "u": "https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf"
+    }
+   ]
+  },
+  {
+   "id": "boosters",
+   "g": "Staying healthy",
+   "title": "How often adult dogs need booster shots",
+   "asks": [
+    "booster",
+    "boosters",
+    "booster shot",
+    "booster shots",
+    "yearly shots",
+    "annual shots",
+    "annual vaccines",
+    "how often vaccinate",
+    "how often vaccines",
+    "how often shots",
+    "vaccines every year",
+    "shots every year",
+    "over vaccinate",
+    "too many vaccines",
+    "how often should i vaccinate",
+    "how often should my dog be vaccinated",
+    "how often does my dog need shots",
+    "how often do dogs need shots",
+    "how often do dogs need vaccines",
+    "need shots every year",
+    "vaccinate every year",
+    "vaccinated every year"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Ask your vet which boosters your dog is due for and why.",
+    "Bring your dog's vaccine record so nothing is repeated without need."
+   ],
+   "dont": [],
+   "know": [
+    "WSAVA says adult dogs should not get the core vaccines more often than necessary, because protection from them lasts many years.",
+    "WSAVA says the other (non-core) vaccines protect for about 1 year.",
+    "Rabies boosters follow local law and the vaccine used. We have not opened a source on local laws."
+   ],
+   "src": [
+    {
+     "t": "World Small Animal Veterinary Association: 2024 Guidelines for the Vaccination of Dogs and Cats",
+     "u": "https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hwprevent",
+   "g": "Staying healthy",
+   "title": "Heartworm prevention",
+   "asks": [
+    "heartworm",
+    "heartworms",
+    "heartworm prevention",
+    "heartworm preventive",
+    "heartworm pill",
+    "heartworm pills",
+    "heartworm medicine",
+    "heartworm medication",
+    "heartworm shot",
+    "heartworm in winter",
+    "heartworm year round",
+    "when to start heartworm",
+    "mosquito",
+    "mosquitoes"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Give the preventive on schedule, and set a reminder.",
+    "Ask your vet which type suits your dog."
+   ],
+   "dont": [],
+   "know": [
+    "The American Heartworm Society recommends heartworm prevention all year.",
+    "Where prevention is only given for part of the year, the society says to start at least 1 month before the heartworm season and continue for up to 6 months after it ends.",
+    "Puppies should start no later than 8 weeks of age.",
+    "The society's summary lists monthly pills, monthly skin treatments, and an injection given every 6 months.",
+    "The summary says a dog can become infected when just one dose is missed or late.",
+    "These points come from the society's 2014 summary. We have not yet checked them against its newer guidelines."
+   ],
+   "src": [
+    {
+     "t": "American Heartworm Society: Summary of the Current Canine Guidelines (revised July 2014)",
+     "u": "https://heartwormsociety.org/images/pdf/Canine-Guidelines-Summary.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hwtest",
+   "g": "Staying healthy",
+   "title": "Heartworm testing",
+   "asks": [
+    "heartworm test",
+    "heartworm testing",
+    "heartworm tested",
+    "test for heartworm",
+    "heartworm blood test",
+    "how often heartworm test",
+    "yearly heartworm test",
+    "annual heartworm test"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Keep a heartworm test on your dog's yearly visit list.",
+    "Tell your vet about any missed or late doses."
+   ],
+   "dont": [],
+   "know": [
+    "The American Heartworm Society recommends testing every year, with an antigen test and a microfilaria test.",
+    "A dog 7 months or older who is starting prevention should be tested right away, 6 months later, 6 months after that, and then every year.",
+    "A puppy started on prevention after 8 weeks of age should be tested 6 months after the first dose, and then every year.",
+    "The test can first detect heartworm about 5 months after infection, so the society says there is no need to test a puppy younger than 7 months.",
+    "The Companion Animal Parasite Council also says to test dogs for heartworm every year.",
+    "The heartworm points come from the society's 2014 summary. We have not yet checked them against its newer guidelines."
+   ],
+   "src": [
+    {
+     "t": "American Heartworm Society: Summary of the Current Canine Guidelines (revised July 2014)",
+     "u": "https://heartwormsociety.org/images/pdf/Canine-Guidelines-Summary.pdf"
+    },
+    {
+     "t": "Companion Animal Parasite Council: General Guidelines for Dogs and Cats (updated April 2025)",
+     "u": "https://capcvet.org/guidelines/general-guidelines/"
+    }
+   ]
+  },
+  {
+   "id": "hwpositive",
+   "g": "Staying healthy",
+   "title": "If your dog tests positive for heartworm",
+   "asks": [
+    "heartworm positive",
+    "positive for heartworm",
+    "tested positive heartworm",
+    "has heartworm",
+    "has heartworms",
+    "heartworm treatment",
+    "treat heartworm",
+    "heartworm cure",
+    "slow kill",
+    "heartworm natural treatment",
+    "heartworm home remedy"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Follow your vet's treatment plan and exercise limits exactly.",
+    "Ask your vet before any planned surgery, such as a spay or neuter."
+   ],
+   "dont": [
+    "Do not rely on herbal or natural treatments. The American Heartworm Society says none has been shown to be safe and effective.",
+    "Do not give aspirin for heartworm. The society does not recommend it.",
+    "Do not use the monthly preventive alone as a slow treatment. The society does not recommend it."
+   ],
+   "know": [
+    "The society's plan: confirm the result, restrict exercise, start a preventive and an antibiotic, then give three injections of the drug that kills the adult worms, on days 60, 90, and 91.",
+    "Exercise stays restricted for 6 to 8 weeks after the last injections.",
+    "For a dog with advanced heartworm disease, the summary says to avoid elective surgery until about 6 months after treatment.",
+    "These points come from the society's 2014 summary. We have not yet checked them against its newer guidelines."
+   ],
+   "src": [
+    {
+     "t": "American Heartworm Society: Summary of the Current Canine Guidelines (revised July 2014)",
+     "u": "https://heartwormsociety.org/images/pdf/Canine-Guidelines-Summary.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hwmissed",
+   "g": "Staying healthy",
+   "title": "Got heartworm while on prevention, or missed a dose",
+   "asks": [
+    "missed heartworm dose",
+    "missed heartworm pill",
+    "late heartworm pill",
+    "forgot heartworm",
+    "skipped heartworm",
+    "heartworm prevention failed",
+    "got heartworm on prevention",
+    "heartworm resistance",
+    "resistant heartworm",
+    "forgot to give the heartworm",
+    "forgot the heartworm",
+    "forgot his heartworm",
+    "forgot her heartworm",
+    "missed a heartworm",
+    "missed the heartworm",
+    "missed his heartworm",
+    "missed her heartworm",
+    "late on heartworm",
+    "late giving heartworm",
+    "missed a month of heartworm"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Tell your vet the dates the doses were given, and ask when to test."
+   ],
+   "dont": [],
+   "know": [
+    "The American Heartworm Society says a dog can become infected when just one dose is missed or late.",
+    "The society says most reports of prevention not working are explained by doses that were missed or not given as directed.",
+    "The society also says heartworms that resist preventives have been documented.",
+    "These points come from the society's 2014 summary. We have not yet checked them against its newer guidelines."
+   ],
+   "src": [
+    {
+     "t": "American Heartworm Society: Summary of the Current Canine Guidelines (revised July 2014)",
+     "u": "https://heartwormsociety.org/images/pdf/Canine-Guidelines-Summary.pdf"
+    }
+   ]
+  },
+  {
+   "id": "deworm",
+   "g": "Staying healthy",
+   "title": "Deworming puppies",
+   "asks": [
+    "deworm",
+    "deworming",
+    "dewormed",
+    "dewormer",
+    "wormer",
+    "worming",
+    "worm my puppy",
+    "puppy worms",
+    "puppy has worms",
+    "when to deworm",
+    "how often deworm",
+    "pregnant dog worms",
+    "nursing dog worms"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Follow your vet's deworming plan, and bring stool samples when asked."
+   ],
+   "dont": [],
+   "know": [
+    "The Companion Animal Parasite Council (CAPC) says to start deworming puppies at 2 weeks of age and repeat every 2 weeks until regular year-round parasite control begins.",
+    "Without year-round control, CAPC says to deworm every 2 weeks until 2 months of age, monthly until 6 months, and four times a year after that.",
+    "CAPC says pregnant and nursing mothers should stay on broad parasite control products."
+   ],
+   "src": [
+    {
+     "t": "Companion Animal Parasite Council: General Guidelines for Dogs and Cats (updated April 2025)",
+     "u": "https://capcvet.org/guidelines/general-guidelines/"
+    }
+   ]
+  },
+  {
+   "id": "parasites",
+   "g": "Staying healthy",
+   "title": "Flea, tick, and worm prevention all year",
+   "asks": [
+    "flea",
+    "fleas",
+    "tick",
+    "ticks",
+    "flea and tick",
+    "flea prevention",
+    "tick prevention",
+    "flea medicine",
+    "tick medicine",
+    "flea treatment",
+    "parasite prevention",
+    "parasites",
+    "year round prevention",
+    "prevention in winter",
+    "tick disease test",
+    "lyme test"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Ask your vet which products fit your dog and your area."
+   ],
+   "dont": [],
+   "know": [
+    "The Companion Animal Parasite Council (CAPC) recommends year-round, broad parasite control for all pets, covering heartworm, intestinal parasites, fleas, and ticks.",
+    "CAPC says to test every year for the diseases ticks carry, especially where those diseases are established or spreading.",
+    "We have not yet opened a source on how to treat a dog that already has fleas."
+   ],
+   "src": [
+    {
+     "t": "Companion Animal Parasite Council: General Guidelines for Dogs and Cats (updated April 2025)",
+     "u": "https://capcvet.org/guidelines/general-guidelines/"
+    }
+   ]
+  },
+  {
+   "id": "fecal",
+   "g": "Staying healthy",
+   "title": "How often a dog needs a stool test",
+   "asks": [
+    "stool test",
+    "stool sample",
+    "fecal test",
+    "fecal exam",
+    "fecal",
+    "poop test",
+    "poop sample",
+    "test for worms",
+    "check for worms",
+    "worms in poop",
+    "worms in stool",
+    "has worms"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Bring a fresh stool sample to your dog's visits when your vet asks for one."
+   ],
+   "dont": [],
+   "know": [
+    "The Companion Animal Parasite Council (CAPC) says to test a dog's stool at least four times in the first year of life.",
+    "For healthy adult dogs, CAPC says at least two times a year.",
+    "We have not yet opened a source on what each kind of worm looks like or how it is treated."
+   ],
+   "src": [
+    {
+     "t": "Companion Animal Parasite Council: General Guidelines for Dogs and Cats (updated April 2025)",
+     "u": "https://capcvet.org/guidelines/general-guidelines/"
+    }
+   ]
+  },
+  {
+   "id": "wormspeople",
+   "g": "Staying healthy",
+   "title": "Keeping dog parasites away from people",
+   "asks": [
+    "catch worms from my dog",
+    "worms from dog",
+    "can humans get worms",
+    "can people get worms",
+    "can i get worms",
+    "kids get worms",
+    "zoonotic",
+    "pick up poop",
+    "dog poop in yard",
+    "clean up poop",
+    "sandbox",
+    "poop in garden"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Pick up your dog's stool right away on walks, and clean the yard every day.",
+    "Cover sandboxes when they are not in use, and protect garden areas from stool.",
+    "Feed commercial or cooked food, not raw diets, and give fresh water."
+   ],
+   "dont": [],
+   "know": [
+    "These steps are in the general guidelines of the Companion Animal Parasite Council (CAPC).",
+    "We have not yet opened a source that lists which dog parasites can infect people."
+   ],
+   "src": [
+    {
+     "t": "Companion Animal Parasite Council: General Guidelines for Dogs and Cats (updated April 2025)",
+     "u": "https://capcvet.org/guidelines/general-guidelines/"
     }
    ]
   }
