@@ -10,6 +10,7 @@
 
   var STOP = {}; ('a an the my our your his her its their is are was were be been am do does did has have had i we you he she it they this that these those of to in on at for with and or but if so as by from up out about into over just really very some any what when why how can could should would will may might me us him them not no yes please help dog dogs puppy puppies pup pet got get gets getting keeps keep seems seem think thinks something there here now today yesterday tonight morning night little bit lot lots much many also too still again been being after before while').split(' ').forEach(function (w) { STOP[w] = 1; });
 
+  /* An ask that starts with "=" matches only as a whole phrase; its words are not used as loose match words. A card with st: 1 keeps its title words out of the strong match words too. */
   /* phrases an owner would say, mapped to the words our cards use */
   var PHRASES = [
     [/\b(throw(?:ing|s)? up|threw up|thrown up|puk(?:e|es|ed|ing)|barf(?:s|ed|ing)?|upchuck\w*|being sick|was sick|got sick)\b/g, ' vomit '],
@@ -69,9 +70,9 @@
     var df = {};
     CARDS.forEach(function (c) {
       c._hi = {}; c._lo = {}; c._ph = [];
-      toks(c.title).forEach(function (t) { c._hi[t] = 1; });
-      (c.asks || []).forEach(function (a) { var n = norm(a).replace(/^(ate )+|( ate)+$/g, '').trim(); if (n && n !== 'ate') c._ph.push(' ' + n + ' '); toks(a).forEach(function (t) { c._hi[t] = 1; }); });
-      [].concat(c.know || [], c['do'] || [], c.dont || [], c.flags || []).forEach(function (x) { toks(x).forEach(function (t) { if (!c._hi[t]) c._lo[t] = 1; }); });
+      c._pt = []; var tt = toks(c.title); if (!c.st) tt.forEach(function (t) { c._hi[t] = 1; });
+      (c.asks || []).forEach(function (a) { var po = a.charAt(0) === '='; if (po) a = a.slice(1); var n = norm(a).replace(/^(ate )+|( ate)+$/g, '').trim(); if (n && n !== 'ate') { c._ph.push(' ' + n + ' '); c._pt.push(toks(a)); } if (!po) toks(a).forEach(function (t) { c._hi[t] = 1; }); });
+      [].concat(c.st ? [c.title] : [], c.know || [], c['do'] || [], c.dont || [], c.flags || []).forEach(function (x) { toks(x).forEach(function (t) { if (!c._hi[t]) c._lo[t] = 1; }); });
       var seen = {}; Object.keys(c._hi).concat(Object.keys(c._lo)).forEach(function (t) { if (!seen[t]) { seen[t] = 1; df[t] = (df[t] || 0) + 1; } });
     });
     N = CARDS.length;
@@ -83,11 +84,15 @@
     var keys = Object.keys(uniq); if (!keys.length) return [];
     var unknown = Math.log(1 + N);
     var total = 0; keys.forEach(function (t) { total += (IDF[t] || unknown); });
+    var ateQ = nq.indexOf(' ate ') > -1;
     CARDS.forEach(function (c) {
-      var s = 0, hi = 0;
-      keys.forEach(function (t) { var w = IDF[t] || 0; if (c._hi[t]) { s += w; hi += w; } else if (c._lo[t]) s += w * 0.3; });
-      var cover = total ? s / total : 0, ph = 0;
-      for (var i = 0; i < c._ph.length; i++) if (nq.indexOf(c._ph[i]) > -1) ph = Math.max(ph, c._ph[i].length);
+      /* a question about something eaten or licked is never answered with a routine care card */
+      if (ateQ && c.st) return;
+      var s = 0, hi = 0, ph = 0, got = {};
+      /* the words of a whole phrase that matched count as matched words for this card */
+      for (var i = 0; i < c._ph.length; i++) if (nq.indexOf(c._ph[i]) > -1) { ph = Math.max(ph, c._ph[i].length); c._pt[i].forEach(function (t) { got[t] = 1; }); }
+      keys.forEach(function (t) { var w = IDF[t] || unknown; if (c._hi[t] || got[t]) { s += w; hi += w; } else if (c._lo[t]) s += w * 0.3; });
+      var cover = total ? s / total : 0;
       var score = cover + (ph ? 0.35 + Math.min(ph, 30) / 100 : 0) + hi / 40;
       if (hi > 0 || ph) list.push({ c: c, score: score, cover: cover, ph: ph });
     });
@@ -162,7 +167,7 @@
   }
   form.addEventListener('submit', function (e) { e.preventDefault(); var q = box.value.trim(); if (q) show(q); });
 
-  fetch('/data/answers.json?v=4').then(function (r) { return r.json(); }).then(function (j) {
+  fetch('/data/answers.json?v=5').then(function (r) { return r.json(); }).then(function (j) {
     CARDS = j.cards || []; index(); browse();
     if (meta) { var src = {}; CARDS.forEach(function (c) { (c.src || []).forEach(function (s) { src[s.u] = 1; }); }); meta.textContent = CARDS.length + ' answers so far, from ' + Object.keys(src).length + ' sources. Last updated ' + (j.updated || '') + '. More are being gathered now.'; }
     function fromHash() { var h = (location.hash || '').replace(/^#a-/, ''); if (!h || h === location.hash) return; for (var i = 0; i < CARDS.length; i++) if (CARDS[i].id === h) { out.textContent = ''; out.hidden = false; out.appendChild(render(CARDS[i])); break; } }

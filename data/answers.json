@@ -1,5 +1,5 @@
 {
- "v": 4,
+ "v": 5,
  "updated": "2026-12-05",
  "cards": [
   {
@@ -1817,26 +1817,28 @@
    "g": "Staying healthy",
    "title": "Which vaccines every dog needs",
    "asks": [
-    "core vaccines",
-    "which vaccines",
-    "what vaccines",
-    "what shots",
-    "which shots",
-    "vaccination",
     "vaccine",
-    "dog shots",
+    "vaccination",
+    "vaccinate",
+    "vaccinated",
     "distemper",
     "parvo",
     "parvovirus",
     "adenovirus",
-    "rabies vaccine",
-    "rabies shot",
-    "leptospirosis vaccine",
-    "lepto vaccine",
-    "lepto shot",
-    "does my dog need vaccines",
-    "does my dog need shots",
-    "need a rabies shot"
+    "rabies",
+    "leptospirosis",
+    "lepto",
+    "=core vaccines",
+    "=which vaccines",
+    "=what vaccines",
+    "=what shots",
+    "=which shots",
+    "=dog shots",
+    "=shots",
+    "=rabies shot",
+    "=lepto shot",
+    "=does my dog need shots",
+    "=need a rabies shot"
    ],
    "urg": "info",
    "flags": [],
@@ -1856,38 +1858,43 @@
      "t": "World Small Animal Veterinary Association: 2024 Guidelines for the Vaccination of Dogs and Cats",
      "u": "https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf"
     }
-   ]
+   ],
+   "st": 1
   },
   {
    "id": "puppyshots",
    "g": "Staying healthy",
    "title": "Puppy vaccine schedule",
    "asks": [
-    "puppy shots",
-    "puppy vaccines",
-    "puppy vaccine schedule",
-    "puppy vaccination",
-    "puppy vaccinations",
-    "first shots",
-    "when do puppies get shots",
-    "puppy booster",
-    "how many shots does a puppy need",
-    "16 weeks",
-    "shots does my puppy need",
-    "shots does a puppy need",
-    "vaccines does my puppy need",
-    "puppies get their shots",
-    "puppies get shots",
-    "puppy get shots",
-    "puppy need shots",
-    "shots for puppies",
-    "shots for my puppy",
-    "shots for a puppy",
-    "vaccines for puppies",
-    "vaccines for my puppy",
-    "vaccinate my puppy",
-    "vaccinate a puppy",
-    "puppy vaccinated"
+    "=puppy shots",
+    "=puppy vaccines",
+    "=puppy vaccine",
+    "=puppy vaccine schedule",
+    "=puppy vaccination",
+    "=puppy vaccinations",
+    "=first shots",
+    "=when do puppies get shots",
+    "=puppy booster",
+    "=how many shots does a puppy need",
+    "=shots does my puppy need",
+    "=shots does a puppy need",
+    "=vaccines does my puppy need",
+    "=vaccines does a puppy need",
+    "=puppies get their shots",
+    "=puppies get shots",
+    "=puppy get shots",
+    "=puppy need shots",
+    "=puppies need shots",
+    "=shots for puppies",
+    "=shots for my puppy",
+    "=shots for a puppy",
+    "=vaccines for puppies",
+    "=vaccines for my puppy",
+    "=vaccinate my puppy",
+    "=vaccinate a puppy",
+    "=puppy vaccinated",
+    "=puppies vaccinated",
+    "=vaccinate puppies"
    ],
    "urg": "info",
    "flags": [],
@@ -1908,7 +1915,8 @@
      "t": "World Small Animal Veterinary Association: 2024 Guidelines for the Vaccination of Dogs and Cats",
      "u": "https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf"
     }
-   ]
+   ],
+   "st": 1
   },
   {
    "id": "boosters",
@@ -1916,27 +1924,29 @@
    "title": "How often adult dogs need booster shots",
    "asks": [
     "booster",
-    "boosters",
-    "booster shot",
-    "booster shots",
-    "yearly shots",
-    "annual shots",
-    "annual vaccines",
-    "how often vaccinate",
-    "how often vaccines",
-    "how often shots",
-    "vaccines every year",
-    "shots every year",
-    "over vaccinate",
-    "too many vaccines",
-    "how often should i vaccinate",
-    "how often should my dog be vaccinated",
-    "how often does my dog need shots",
-    "how often do dogs need shots",
-    "how often do dogs need vaccines",
-    "need shots every year",
-    "vaccinate every year",
-    "vaccinated every year"
+    "=booster shot",
+    "=booster shots",
+    "=yearly shots",
+    "=annual shots",
+    "=annual vaccines",
+    "=yearly vaccines",
+    "=how often vaccinate",
+    "=how often vaccines",
+    "=how often shots",
+    "=vaccines every year",
+    "=shots every year",
+    "=over vaccinate",
+    "=too many vaccines",
+    "=too many shots",
+    "=how often should i vaccinate",
+    "=how often should my dog be vaccinated",
+    "=how often does my dog need shots",
+    "=how often do dogs need shots",
+    "=how often do dogs need vaccines",
+    "=how often does my dog need vaccines",
+    "=need shots every year",
+    "=vaccinate every year",
+    "=vaccinated every year"
    ],
    "urg": "info",
    "flags": [],
@@ -1955,6 +1965,74 @@
      "t": "World Small Animal Veterinary Association: 2024 Guidelines for the Vaccination of Dogs and Cats",
      "u": "https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf"
     }
+   ],
+   "st": 1
+  },
+  {
+   "id": "vaccinereaction",
+   "g": "Staying healthy",
+   "st": 1,
+   "title": "Reactions after a vaccine",
+   "asks": [
+    "=vaccine reaction",
+    "=reaction to vaccine",
+    "=reaction to a vaccine",
+    "=reaction to the vaccine",
+    "=reaction to shots",
+    "=reaction to his shots",
+    "=reaction to her shots",
+    "=vaccine side effects",
+    "=side effects of vaccines",
+    "=after shots",
+    "=after his shots",
+    "=after her shots",
+    "=after their shots",
+    "=after a shot",
+    "=after vaccine",
+    "=after a vaccine",
+    "=after the vaccine",
+    "=after his vaccine",
+    "=after her vaccine",
+    "=after vaccines",
+    "=after vaccination",
+    "=after vaccinations",
+    "=after getting vaccinated",
+    "=after being vaccinated",
+    "=got vaccinated and",
+    "=was vaccinated and",
+    "=since his shots",
+    "=since her shots",
+    "=since the vaccine",
+    "=allergic to vaccine"
+   ],
+   "urg": "watch",
+   "flags": [
+    "Collapse or unconsciousness",
+    "Trouble breathing"
+   ],
+   "do": [
+    "If your dog collapses or has trouble breathing, go to a vet or emergency animal hospital now.",
+    "For any other sign after a vaccine, call your vet and say which vaccine was given and when the signs began."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Medical Association lists trouble breathing and unconsciousness among the emergencies that need a vet right away.",
+    "A survey of 57,300 vaccinated dogs at 573 animal hospitals in Japan found a reaction of any kind in 62.7 of every 10,000 dogs.",
+    "Skin signs were the most common: swelling of the face, itching, hives, and redness. Vomiting and diarrhea came next.",
+    "The most severe kind, anaphylaxis, was seen in 7.2 of every 10,000 dogs. Its signs included collapse and labored breathing. One dog died.",
+    "Every case of anaphylaxis began within 60 minutes of the vaccine, and about half began within 5 minutes.",
+    "Of all the reactions, 83 percent were seen within 12 hours.",
+    "The survey covered combined vaccines other than rabies, in one country."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Medical Association: emergencies that need immediate veterinary care",
+     "u": "https://www.avma.org/public/EmergencyCare/Pages/animal-emergencies.aspx"
+    },
+    {
+     "t": "Survey of vaccine reactions in 57,300 dogs at 573 animal hospitals in Japan (PubMed Central article PMC7112591)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7112591"
+    }
    ]
   },
   {
@@ -1963,19 +2041,17 @@
    "title": "Heartworm prevention",
    "asks": [
     "heartworm",
-    "heartworms",
-    "heartworm prevention",
-    "heartworm preventive",
-    "heartworm pill",
-    "heartworm pills",
-    "heartworm medicine",
-    "heartworm medication",
-    "heartworm shot",
-    "heartworm in winter",
-    "heartworm year round",
-    "when to start heartworm",
     "mosquito",
-    "mosquitoes"
+    "=heartworm prevention",
+    "=heartworm preventive",
+    "=heartworm pill",
+    "=heartworm pills",
+    "=heartworm medicine",
+    "=heartworm medication",
+    "=heartworm shot",
+    "=heartworm in winter",
+    "=heartworm year round",
+    "=when to start heartworm"
    ],
    "urg": "info",
    "flags": [],
@@ -1997,21 +2073,23 @@
      "t": "American Heartworm Society: Summary of the Current Canine Guidelines (revised July 2014)",
      "u": "https://heartwormsociety.org/images/pdf/Canine-Guidelines-Summary.pdf"
     }
-   ]
+   ],
+   "st": 1
   },
   {
    "id": "hwtest",
    "g": "Staying healthy",
    "title": "Heartworm testing",
    "asks": [
-    "heartworm test",
-    "heartworm testing",
-    "heartworm tested",
-    "test for heartworm",
-    "heartworm blood test",
-    "how often heartworm test",
-    "yearly heartworm test",
-    "annual heartworm test"
+    "=heartworm test",
+    "=heartworm testing",
+    "=heartworm tested",
+    "=tested for heartworm",
+    "=test for heartworm",
+    "=heartworm blood test",
+    "=how often heartworm test",
+    "=yearly heartworm test",
+    "=annual heartworm test"
    ],
    "urg": "info",
    "flags": [],
@@ -2037,24 +2115,33 @@
      "t": "Companion Animal Parasite Council: General Guidelines for Dogs and Cats (updated April 2025)",
      "u": "https://capcvet.org/guidelines/general-guidelines/"
     }
-   ]
+   ],
+   "st": 1
   },
   {
    "id": "hwpositive",
    "g": "Staying healthy",
    "title": "If your dog tests positive for heartworm",
    "asks": [
-    "heartworm positive",
-    "positive for heartworm",
-    "tested positive heartworm",
-    "has heartworm",
-    "has heartworms",
-    "heartworm treatment",
-    "treat heartworm",
-    "heartworm cure",
-    "slow kill",
-    "heartworm natural treatment",
-    "heartworm home remedy"
+    "=heartworm positive",
+    "=positive for heartworm",
+    "=positive for heartworms",
+    "=tested positive heartworm",
+    "=has heartworm",
+    "=has heartworms",
+    "=have heartworm",
+    "=have heartworms",
+    "=heartworm treatment",
+    "=treatment for heartworm",
+    "=treatment for heartworms",
+    "=treat heartworm",
+    "=treat heartworms",
+    "=heartworm cure",
+    "=cure heartworm",
+    "=slow kill",
+    "=heartworm natural treatment",
+    "=heartworm home remedy",
+    "=home remedy for heartworm"
    ],
    "urg": "info",
    "flags": [],
@@ -2078,33 +2165,35 @@
      "t": "American Heartworm Society: Summary of the Current Canine Guidelines (revised July 2014)",
      "u": "https://heartwormsociety.org/images/pdf/Canine-Guidelines-Summary.pdf"
     }
-   ]
+   ],
+   "st": 1
   },
   {
    "id": "hwmissed",
    "g": "Staying healthy",
    "title": "Got heartworm while on prevention, or missed a dose",
    "asks": [
-    "missed heartworm dose",
-    "missed heartworm pill",
-    "late heartworm pill",
-    "forgot heartworm",
-    "skipped heartworm",
-    "heartworm prevention failed",
-    "got heartworm on prevention",
-    "heartworm resistance",
-    "resistant heartworm",
-    "forgot to give the heartworm",
-    "forgot the heartworm",
-    "forgot his heartworm",
-    "forgot her heartworm",
-    "missed a heartworm",
-    "missed the heartworm",
-    "missed his heartworm",
-    "missed her heartworm",
-    "late on heartworm",
-    "late giving heartworm",
-    "missed a month of heartworm"
+    "=missed heartworm dose",
+    "=missed heartworm pill",
+    "=late heartworm pill",
+    "=forgot heartworm",
+    "=skipped heartworm",
+    "=heartworm prevention failed",
+    "=got heartworm on prevention",
+    "=heartworm resistance",
+    "=resistant heartworm",
+    "=forgot to give the heartworm",
+    "=forgot the heartworm",
+    "=forgot his heartworm",
+    "=forgot her heartworm",
+    "=missed a heartworm",
+    "=missed the heartworm",
+    "=missed his heartworm",
+    "=missed her heartworm",
+    "=late on heartworm",
+    "=late giving heartworm",
+    "=missed a month of heartworm",
+    "=missed a dose of heartworm"
    ],
    "urg": "info",
    "flags": [],
@@ -2123,7 +2212,8 @@
      "t": "American Heartworm Society: Summary of the Current Canine Guidelines (revised July 2014)",
      "u": "https://heartwormsociety.org/images/pdf/Canine-Guidelines-Summary.pdf"
     }
-   ]
+   ],
+   "st": 1
   },
   {
    "id": "deworm",
@@ -2131,18 +2221,18 @@
    "title": "Deworming puppies",
    "asks": [
     "deworm",
-    "deworming",
-    "dewormed",
     "dewormer",
     "wormer",
-    "worming",
-    "worm my puppy",
-    "puppy worms",
-    "puppy has worms",
-    "when to deworm",
-    "how often deworm",
-    "pregnant dog worms",
-    "nursing dog worms"
+    "=worm my puppy",
+    "=worm my dog",
+    "=puppy worms",
+    "=puppy has worms",
+    "=puppies have worms",
+    "=when to deworm",
+    "=how often deworm",
+    "=pregnant dog worms",
+    "=nursing dog worms",
+    "=worming"
    ],
    "urg": "info",
    "flags": [],
@@ -2160,7 +2250,8 @@
      "t": "Companion Animal Parasite Council: General Guidelines for Dogs and Cats (updated April 2025)",
      "u": "https://capcvet.org/guidelines/general-guidelines/"
     }
-   ]
+   ],
+   "st": 1
   },
   {
    "id": "parasites",
@@ -2168,21 +2259,19 @@
    "title": "Flea, tick, and worm prevention all year",
    "asks": [
     "flea",
-    "fleas",
     "tick",
-    "ticks",
-    "flea and tick",
-    "flea prevention",
-    "tick prevention",
-    "flea medicine",
-    "tick medicine",
-    "flea treatment",
-    "parasite prevention",
-    "parasites",
-    "year round prevention",
-    "prevention in winter",
-    "tick disease test",
-    "lyme test"
+    "parasite",
+    "=flea and tick",
+    "=flea prevention",
+    "=tick prevention",
+    "=flea medicine",
+    "=tick medicine",
+    "=flea treatment",
+    "=parasite prevention",
+    "=year round prevention",
+    "=prevention in winter",
+    "=tick disease test",
+    "=lyme test"
    ],
    "urg": "info",
    "flags": [],
@@ -2200,25 +2289,29 @@
      "t": "Companion Animal Parasite Council: General Guidelines for Dogs and Cats (updated April 2025)",
      "u": "https://capcvet.org/guidelines/general-guidelines/"
     }
-   ]
+   ],
+   "st": 1
   },
   {
    "id": "fecal",
    "g": "Staying healthy",
    "title": "How often a dog needs a stool test",
    "asks": [
-    "stool test",
-    "stool sample",
-    "fecal test",
-    "fecal exam",
     "fecal",
-    "poop test",
-    "poop sample",
-    "test for worms",
-    "check for worms",
-    "worms in poop",
-    "worms in stool",
-    "has worms"
+    "=stool test",
+    "=stool sample",
+    "=fecal test",
+    "=fecal exam",
+    "=poop test",
+    "=poop sample",
+    "=test for worms",
+    "=check for worms",
+    "=worms in poop",
+    "=worms in stool",
+    "=worms in his poop",
+    "=worms in her poop",
+    "=has worms",
+    "=have worms"
    ],
    "urg": "info",
    "flags": [],
@@ -2236,25 +2329,31 @@
      "t": "Companion Animal Parasite Council: General Guidelines for Dogs and Cats (updated April 2025)",
      "u": "https://capcvet.org/guidelines/general-guidelines/"
     }
-   ]
+   ],
+   "st": 1
   },
   {
    "id": "wormspeople",
    "g": "Staying healthy",
    "title": "Keeping dog parasites away from people",
    "asks": [
-    "catch worms from my dog",
-    "worms from dog",
-    "can humans get worms",
-    "can people get worms",
-    "can i get worms",
-    "kids get worms",
     "zoonotic",
-    "pick up poop",
-    "dog poop in yard",
-    "clean up poop",
     "sandbox",
-    "poop in garden"
+    "=catch worms from my dog",
+    "=worms from my dog",
+    "=worms from dog",
+    "=worms from dogs",
+    "=can humans get worms",
+    "=can people get worms",
+    "=can i get worms",
+    "=kids get worms",
+    "=pick up poop",
+    "=picking up poop",
+    "=dog poop in yard",
+    "=poop in the yard",
+    "=clean up poop",
+    "=poop in garden",
+    "=poop in the garden"
    ],
    "urg": "info",
    "flags": [],
@@ -2273,7 +2372,417 @@
      "t": "Companion Animal Parasite Council: General Guidelines for Dogs and Cats (updated April 2025)",
      "u": "https://capcvet.org/guidelines/general-guidelines/"
     }
-   ]
+   ],
+   "st": 1
+  },
+  {
+   "id": "vetvisits",
+   "g": "Staying healthy",
+   "title": "How often a dog should see the vet",
+   "asks": [
+    "checkup",
+    "=how often vet",
+    "=how often should my dog see the vet",
+    "=how often should my dog go to the vet",
+    "=how often should i take my dog to the vet",
+    "=how often do dogs need to go to the vet",
+    "=check up",
+    "=wellness exam",
+    "=wellness visit",
+    "=annual exam",
+    "=yearly exam",
+    "=yearly visit",
+    "=annual visit",
+    "=physical exam",
+    "=routine vet visit",
+    "=vet every year"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Book a checkup at least once a year, and ask your vet whether your dog needs to come more often."
+   ],
+   "dont": [],
+   "know": [
+    "The joint guidelines of the American Animal Hospital Association and the American Veterinary Medical Association say every dog should have a veterinary exam at least once a year, and that more frequent visits may suit many dogs.",
+    "The exam includes a look at the teeth, a pain check, and scoring of body and muscle condition.",
+    "The guidelines list a heartworm test every year and a test for internal parasites at least every year.",
+    "They also list year-round parasite control, and identification that includes a microchip."
+   ],
+   "src": [
+    {
+     "t": "American Animal Hospital Association and American Veterinary Medical Association: Canine Preventive Healthcare Guidelines",
+     "u": "https://www.avma.org/KB/Policies/Pages/AAHA-AVMA-Canine-Preventive-Healthcare-Guidelines.aspx"
+    }
+   ],
+   "st": 1
+  },
+  {
+   "id": "microchip",
+   "g": "Staying healthy",
+   "title": "Microchips and getting a lost dog home",
+   "asks": [
+    "microchip",
+    "microchipped",
+    "microchipping",
+    "=micro chip",
+    "=chip my dog",
+    "=get my dog chipped",
+    "=dog chipped",
+    "=lost dog",
+    "=lost my dog",
+    "=dog ran away",
+    "=ran away",
+    "=dog is missing",
+    "=dog went missing",
+    "=find my lost dog",
+    "=register microchip",
+    "=update microchip"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Register the chip, and update your phone number every time it changes.",
+    "Ask your vet to scan the chip at a visit to confirm it reads."
+   ],
+   "dont": [],
+   "know": [
+    "The AAHA and AVMA preventive care guidelines list identification that includes a microchip for every dog.",
+    "In a study of 53 United States animal shelters, the owner was found for 74.1 percent of stray dogs that had a microchip.",
+    "When the owner could not be found, the most common reason was a wrong or disconnected phone number (35.4 percent of those cases).",
+    "When shelters contacted a microchip registry, only 58.1 percent of the animals were registered in it.",
+    "The study covered 2007 to 2008. We have not yet opened a source on what to do in the first hours after a dog goes missing."
+   ],
+   "src": [
+    {
+     "t": "American Animal Hospital Association and American Veterinary Medical Association: Canine Preventive Healthcare Guidelines",
+     "u": "https://www.avma.org/KB/Policies/Pages/AAHA-AVMA-Canine-Preventive-Healthcare-Guidelines.aspx"
+    },
+    {
+     "t": "Lord and others, Journal of the American Veterinary Medical Association (2009): Characterization of animals with microchips entering animal shelters (via PubMed)",
+     "u": "https://doi.org/10.2460/javma.235.2.160"
+    }
+   ],
+   "st": 1
+  },
+  {
+   "id": "spayneuter",
+   "g": "Staying healthy",
+   "title": "When to spay or neuter",
+   "asks": [
+    "spay",
+    "neuter",
+    "desex",
+    "castrate",
+    "castration",
+    "=get my dog fixed",
+    "=dog fixed",
+    "=get him fixed",
+    "=get her fixed",
+    "=getting fixed",
+    "=best age to neuter",
+    "=best age to spay",
+    "=when to neuter",
+    "=when to spay",
+    "=early neutering",
+    "=age to spay",
+    "=age to neuter"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Talk through your dog's breed, sex, and size with your vet before choosing a date."
+   ],
+   "dont": [],
+   "know": [
+    "The AAHA and AVMA preventive care guidelines list spaying or neutering for every dog unless the dog is meant for breeding.",
+    "A University of California, Davis study of 35 breeds found big differences between breeds. In most cases, the age of neutering could be chosen without raising the risk of the joint disorders and cancers studied.",
+    "In that study, small breeds showed no added joint risk with neutering. Two small breeds, the Boston Terrier and the Shih Tzu, showed more cancers.",
+    "In a companion study of mixed-breed dogs, those under 20 kilograms showed no added joint risk. For dogs of 20 kilograms or more, neutering before 1 year was linked to joint disorders, commonly at 3 times the level of intact dogs.",
+    "That mixed-breed study found no significant rise in the cancers studied in any weight group.",
+    "These studies come from the records of one veterinary hospital. They show links, and they cannot prove cause."
+   ],
+   "src": [
+    {
+     "t": "American Animal Hospital Association and American Veterinary Medical Association: Canine Preventive Healthcare Guidelines",
+     "u": "https://www.avma.org/KB/Policies/Pages/AAHA-AVMA-Canine-Preventive-Healthcare-Guidelines.aspx"
+    },
+    {
+     "t": "Hart and others, Frontiers in Veterinary Science (2020): Age of Neutering for 35 Breeds of Dogs (via PubMed)",
+     "u": "https://doi.org/10.3389/fvets.2020.00388"
+    },
+    {
+     "t": "Hart and others, Frontiers in Veterinary Science (2020): Age of Neutering for Mixed Breed Dogs of Five Weight Categories (via PubMed)",
+     "u": "https://doi.org/10.3389/fvets.2020.00472"
+    }
+   ],
+   "st": 1
+  },
+  {
+   "id": "neuterretrievers",
+   "g": "Staying healthy",
+   "title": "Neutering age in Golden Retrievers and Labradors",
+   "asks": [
+    "=golden retriever neuter",
+    "=golden retriever spay",
+    "=golden retriever neutered",
+    "=golden retriever spayed",
+    "=neuter golden",
+    "=spay golden",
+    "=neuter my golden",
+    "=spay my golden",
+    "=neuter a golden",
+    "=spay a golden",
+    "=labrador neuter",
+    "=labrador spay",
+    "=neuter lab",
+    "=spay lab",
+    "=neuter my lab",
+    "=spay my lab",
+    "=neuter a lab",
+    "=spay a lab",
+    "=neuter my labrador",
+    "=spay my labrador",
+    "=neuter a labrador",
+    "=spay a labrador",
+    "=neutering and cancer",
+    "=neutering cause cancer",
+    "=neutering hip dysplasia",
+    "=neutering joint problems"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Bring these numbers to your vet, and decide on timing together."
+   ],
+   "dont": [],
+   "know": [
+    "A 2014 study used the records of 1,015 Golden Retrievers and 1,500 Labrador Retrievers at the University of California, Davis veterinary hospital.",
+    "Golden Retrievers: 27 percent of males neutered before 6 months had at least one joint disorder, five times the rate in intact males. For females neutered before 6 months, the figure was about 20 percent, four times the intact rate.",
+    "Labrador Retrievers: neutering before 6 months roughly doubled joint disorders, from about 5 percent in intact dogs to 11 to 12 percent.",
+    "Female Golden Retrievers neutered at any age after 6 months had 3 to 4 times the intact rate of the cancers studied. In male Golden Retrievers and in Labradors, neutering had little effect on those cancers.",
+    "This is one hospital's records. It shows links, and it cannot prove cause."
+   ],
+   "src": [
+    {
+     "t": "Hart and others, PLoS ONE (2014): Long-Term Health Effects of Neutering Dogs: Comparison of Labrador Retrievers with Golden Retrievers",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4096726"
+    }
+   ],
+   "st": 1
+  },
+  {
+   "id": "teeth",
+   "g": "Staying healthy",
+   "title": "Dog teeth and brushing",
+   "asks": [
+    "toothbrush",
+    "toothpaste",
+    "tartar",
+    "plaque",
+    "=brush teeth",
+    "=brushing teeth",
+    "=brush my dogs teeth",
+    "=dental care",
+    "=dental cleaning",
+    "=teeth cleaning",
+    "=teeth cleaned",
+    "=clean teeth",
+    "=clean my dogs teeth",
+    "=care for my dogs teeth",
+    "=look after my dogs teeth",
+    "=bad breath",
+    "=gum disease",
+    "=breath stinks",
+    "=breath smells"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Ask your vet to show you how to brush your dog's teeth.",
+    "Have your vet check your dog's mouth at regular visits."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Dental College recommends daily dental care at home from an early age, including brushing.",
+    "The college also recommends regular exams by a veterinarian.",
+    "The college says the most important part of a professional cleaning is cleaning inside the pocket between the gum and the tooth, which is impossible on an awake animal.",
+    "We have not yet opened a source on which dental chews or products work."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Dental College: Companion Animal Dental Scaling Without Anesthesia (position statement, 2004)",
+     "u": "https://avdc.org/wp-content/uploads/2019/AVDC-pos-stmts/Dental_Scaling_Without_Anesthesia.pdf"
+    }
+   ],
+   "st": 1
+  },
+  {
+   "id": "dentalnoanesthesia",
+   "g": "Staying healthy",
+   "title": "Teeth cleaning without anesthesia",
+   "asks": [
+    "=anesthesia free dental",
+    "=anesthesia free cleaning",
+    "=anesthesia free teeth cleaning",
+    "=anesthesia free teeth",
+    "=non anesthetic dental",
+    "=teeth cleaning without anesthesia",
+    "=teeth cleaned without anesthesia",
+    "=dental without anesthesia",
+    "=cleaning without anesthesia",
+    "=awake dental",
+    "=groomer clean teeth",
+    "=groomer scale teeth",
+    "=scaling without anesthesia"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Ask your vet what checks are done before anesthesia and how your dog is monitored."
+   ],
+   "dont": [],
+   "know": [
+    "The American Veterinary Dental College calls dental scaling on a pet that is not under anesthesia inappropriate.",
+    "The college says removing tartar from the visible part of the tooth has little effect on a pet's health, and that the effect is purely cosmetic.",
+    "The most important cleaning is inside the pocket between the gum and the tooth. The college says that is impossible on an awake animal.",
+    "A slight head movement can injure the mouth, and the person doing the work may be bitten.",
+    "Under anesthesia, a breathing tube with a cuff protects the airway and lungs.",
+    "The college says anesthesia will never be free of all risk, and that modern methods keep the risk down.",
+    "The statement dates from 2004."
+   ],
+   "src": [
+    {
+     "t": "American Veterinary Dental College: Companion Animal Dental Scaling Without Anesthesia (position statement, 2004)",
+     "u": "https://avdc.org/wp-content/uploads/2019/AVDC-pos-stmts/Dental_Scaling_Without_Anesthesia.pdf"
+    }
+   ],
+   "st": 1
+  },
+  {
+   "id": "anesthesia",
+   "g": "Staying healthy",
+   "title": "How risky anesthesia is for dogs",
+   "asks": [
+    "anesthesia",
+    "anaesthesia",
+    "anesthetic",
+    "sedation",
+    "sedated",
+    "=put under",
+    "=going under",
+    "=is anesthesia safe",
+    "=anesthesia risk",
+    "=die under anesthesia",
+    "=surgery risk",
+    "=old dog anesthesia"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Ask your vet how your dog will be checked before anesthesia and watched during and after it."
+   ],
+   "dont": [],
+   "know": [
+    "A study of 55,022 dogs at 405 veterinary centers in several countries found that 0.69 percent died of causes related to anesthesia. It counted deaths from the first sedative until 48 hours after the breathing tube came out.",
+    "Most of those deaths, 81 percent, happened after the procedure.",
+    "The risk was higher with age, with obesity, and in dogs rated as sicker before anesthesia. It was also higher for urgent procedures.",
+    "The authors say careful evaluation, drug choice, and monitoring can go with lower risk.",
+    "The study covered all kinds of procedures, and the centers were not picked at random."
+   ],
+   "src": [
+    {
+     "t": "Redondo and others, The Veterinary Record (2024): Anaesthetic mortality in dogs: A worldwide analysis and risk assessment (via PubMed)",
+     "u": "https://doi.org/10.1002/vetr.3604"
+    }
+   ],
+   "st": 1
+  },
+  {
+   "id": "weight",
+   "g": "Staying healthy",
+   "title": "How to tell if a dog is overweight",
+   "asks": [
+    "overweight",
+    "obese",
+    "obesity",
+    "chubby",
+    "underweight",
+    "=over weight",
+    "=too fat",
+    "=is my dog fat",
+    "=dog is fat",
+    "=too skinny",
+    "=too thin",
+    "=ideal weight",
+    "=healthy weight",
+    "=body condition",
+    "=body condition score",
+    "=feel ribs",
+    "=see ribs",
+    "=see his ribs",
+    "=see her ribs",
+    "=lose weight"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Feel along your dog's ribs, look down from above for a waist, and look from the side for a tucked belly.",
+    "Ask your vet for a body condition score and a target weight."
+   ],
+   "dont": [],
+   "know": [
+    "Vets score a dog's body condition on a scale of 1 to 9. On that scale, 4 and 5 are ideal. A 5-point scale also exists.",
+    "Ideal (5): the ribs can be felt without extra fat over them, a waist shows behind the ribs from above, and the belly tucks up from the side.",
+    "Over ideal (7): the ribs are hard to feel under heavy fat, with fat over the lower back and the base of the tail. The waist is missing or barely there.",
+    "Over ideal (8 to 9): the ribs cannot be felt, or only with firm pressure. There is no waist and no tuck, and the belly may bulge.",
+    "Under ideal (1): the ribs, spine, and hip bones show from a distance, with no body fat and clear muscle loss.",
+    "We have not yet opened a source on how much to feed for weight loss."
+   ],
+   "src": [
+    {
+     "t": "World Small Animal Veterinary Association: Body Condition Score chart for dogs (2013)",
+     "u": "https://vmc.vet.osu.edu/sites/default/files/documents/wsava-bcs-chart-dogs-cats.pdf"
+    },
+    {
+     "t": "Merck Veterinary Manual: Body Condition Score Scales for Dogs and Cats",
+     "u": "https://www.merckvetmanual.com/multimedia/table/body-condition-score-scales-for-dogs-and-cats"
+    }
+   ],
+   "st": 1
+  },
+  {
+   "id": "lean",
+   "g": "Staying healthy",
+   "title": "Does staying lean help a dog live longer",
+   "asks": [
+    "=live longer",
+    "=longer life",
+    "=feed less",
+    "=lean dog",
+    "=stay lean",
+    "=calorie restriction",
+    "=diet restriction"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Ask your vet for a target body condition and a daily feeding amount."
+   ],
+   "dont": [],
+   "know": [
+    "In a study of 48 Labrador Retrievers kept in pairs, one dog of each pair was fed 25 percent less than its partner from 8 weeks of age for life.",
+    "The dogs fed less weighed less, had less body fat, and had a significantly longer median life span.",
+    "Signs of long-term disease generally started later in the dogs fed less.",
+    "The study was run by researchers at a pet food company, in one breed. It does not prove the same result for every dog."
+   ],
+   "src": [
+    {
+     "t": "Kealy and others, Journal of the American Veterinary Medical Association (2002): Effects of diet restriction on life span and age-related changes in dogs (via PubMed)",
+     "u": "https://doi.org/10.2460/javma.2002.220.1315"
+    }
+   ],
+   "st": 1
   }
  ]
 }
