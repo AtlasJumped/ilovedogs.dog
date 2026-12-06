@@ -6,7 +6,7 @@
   var d = document, form = d.getElementById('ask-form'), box = d.getElementById('ask-q'), out = d.getElementById('ask-out'),
     topics = d.getElementById('ask-topics'), meta = d.getElementById('ask-meta');
   if (!form || !box || !out) return;
-  var CARDS = [], IDF = {}, N = 0, lastQ = '';
+  var CARDS = [], IDF = {}, N = 0, lastQ = '', HMR = null;
 
   var STOP = {}; ('a an the my our your his her its their is are was were be been am do does did has have had i we you he she it they this that these those of to in on at for with and or but if so as by from up out about into over just really very some any what when why how can could should would will may might me us him them not no yes please help dog dogs puppy puppies pup pet got get gets getting keeps keep seems seem think thinks something there here now today yesterday tonight morning night little bit lot lots much many also too still again been being after before while cant cannot wont isnt doesnt dont didnt').split(' ').forEach(function (w) { STOP[w] = 1; });
 
@@ -121,8 +121,16 @@
     w.appendChild(el('h3', '', c.title));
     if (c.flags && c.flags.length) { var f = el('div', 'sd-now'); f.appendChild(el('b', '', 'Go to a vet now if you see:')); f.appendChild(ul(c.flags)); w.appendChild(f); }
     if (c['do'] && c['do'].length) { w.appendChild(el('h4', '', 'What to do')); w.appendChild(ul(c['do'])); }
+    if (c.urg !== 'now' && d.getElementById('call')) { var cp = el('p', 'note', 'Not sure whether your dog needs to be seen? '), ca = el('a', '', 'See who you can call.'); ca.href = '#call'; cp.appendChild(ca); w.appendChild(cp); }
     if (c.dont && c.dont.length) { w.appendChild(el('h4', '', 'What not to do')); w.appendChild(ul(c.dont)); }
     if (c.know && c.know.length) { w.appendChild(el('h4', '', 'What the sources say')); w.appendChild(ul(c.know)); }
+    if (HMR && HMR.urg) {
+      var hv = (HMR.g && HMR.g[c.g] ? HMR.g[c.g] : []).concat(HMR.urg[c.urg] || HMR.urg.info || []);
+      if (HMR.last) hv = hv.concat([HMR.last]);
+      var hb = el('div', 'ans-hmr'); hb.appendChild(el('h4', '', HMR.title || 'The HMR view')); hb.appendChild(el('p', 'note', HMR.note || '')); hb.appendChild(ul(hv));
+      if (HMR.link) { var hp = el('p', 'note'), ha = el('a', '', HMR.link.t); ha.href = HMR.link.u; ha.rel = 'noopener'; hp.appendChild(ha); hb.appendChild(hp); }
+      w.appendChild(hb);
+    }
     w.appendChild(el('h4', '', 'Where to check us'));
     var s = el('ul', 'ans-src'); (c.src || []).forEach(function (x) { var li = el('li'), a = el('a', '', x.t); a.href = x.u; a.rel = 'noopener'; li.appendChild(a); s.appendChild(li); }); w.appendChild(s);
     w.appendChild(el('p', 'note', 'This is general information taken from the sources linked above. It is not a diagnosis, and it has not yet been reviewed by a veterinarian. Your vet knows your dog; we do not.'));
@@ -172,8 +180,8 @@
   }
   form.addEventListener('submit', function (e) { e.preventDefault(); var q = box.value.trim(); if (q) show(q); });
 
-  fetch('/data/answers.json?v=7').then(function (r) { return r.json(); }).then(function (j) {
-    CARDS = j.cards || []; index(); browse();
+  fetch('/data/answers.json?v=8').then(function (r) { return r.json(); }).then(function (j) {
+    CARDS = j.cards || []; HMR = j.hmr || null; index(); browse();
     if (meta) { var src = {}; CARDS.forEach(function (c) { (c.src || []).forEach(function (s) { src[s.u] = 1; }); }); meta.textContent = CARDS.length + ' answers so far, from ' + Object.keys(src).length + ' sources. Last updated ' + (j.updated || '') + '. More are being gathered now.'; }
     function fromHash() { var h = (location.hash || '').replace(/^#a-/, ''); if (!h || h === location.hash) return; for (var i = 0; i < CARDS.length; i++) if (CARDS[i].id === h) { out.textContent = ''; out.hidden = false; out.appendChild(render(CARDS[i])); break; } }
     fromHash(); window.addEventListener('hashchange', fromHash);

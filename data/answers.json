@@ -1,5 +1,5 @@
 {
- "v": 7,
+ "v": 8,
  "updated": "2026-12-05",
  "cards": [
   {
@@ -3195,5 +3195,50 @@
    ],
    "st": 1
   }
- ]
+ ],
+ "hmr": {
+  "title": "The HMR view",
+  "note": "This part is not veterinary evidence. It is how our values, from the Holistic Model of Reality (HMR), apply to this situation. The sources above come first.",
+  "link": {
+   "t": "The values behind this",
+   "u": "https://universemodel.ai/values.html"
+  },
+  "last": "For any decision about treatment or medicine, part of the HMR answer is always the same: talk to a clinician you trust.",
+  "urg": {
+   "now": [
+    "Care for all life. In HMR, your dog shares the same consciousness in a different body. Its suffering counts.",
+    "Suffering is a signal that something is wrong. Your dog can feel it and cannot fix it. Act on the signal now.",
+    "Responsibility grows with capability. You can call and drive. Your dog cannot. This decision is yours to own.",
+    "Be truthful. Tell the vet exactly what happened and when, including the parts you would rather not say."
+   ],
+   "call": [
+    "Care for all life. In HMR, your dog shares the same consciousness in a different body. Its suffering counts.",
+    "Suffering is a signal that something is wrong. Your dog can feel it and cannot fix it. Act on the signal now.",
+    "Responsibility grows with capability. You can call and drive. Your dog cannot. This decision is yours to own."
+   ],
+   "vet": [
+    "Treat others as you would want to be treated in their place. Your dog cannot say where it hurts. Picture yourself in its place, unable to speak, and do what you would want done.",
+    "Suffering is a signal that something is wrong. Do not wait for it to get loud. If you are unsure, call.",
+    "Be truthful. Write down what you see and when, and tell your vet all of it.",
+    "Cooperate. You and your vet are on the same side. Bring your notes and these sources, and decide together."
+   ],
+   "watch": [
+    "Treat others as you would want to be treated in their place. Your dog cannot say where it hurts. Picture yourself in its place, unable to speak, and do what you would want done.",
+    "Suffering is a signal that something is wrong. Do not wait for it to get loud. If you are unsure, call.",
+    "Be truthful. Write down what you see and when, and tell your vet all of it.",
+    "Stay open, keep testing. Keep watching. If the signs change, change the plan."
+   ],
+   "info": [
+    "Responsibility grows with capability. Your dog cannot book a checkup or read a label. This care is ours to give.",
+    "Care for all life. A dog's comfort and health matter for their own sake.",
+    "Cooperate. Make these choices with your vet, who knows your dog.",
+    "Stay open, keep testing. Guidance changes. We date our sources and say what we have not checked."
+   ]
+  },
+  "g": {
+   "Ate something": [
+    "Be truthful. Say exactly what your dog ate, how much, and when. A low guess helps no one."
+   ]
+  }
+ }
 }

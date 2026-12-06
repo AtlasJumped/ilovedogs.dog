@@ -169,3 +169,5 @@ footer .wrap::before{content:"";display:block;height:26px;margin:0 0 12px;backgr
 .ans-src a{overflow-wrap:anywhere}
 #ask-topics h3{margin:14px 0 0;font-size:1rem}
 .sd-chip{text-align:left;padding:8px 14px;line-height:1.3}
+
+.ans-hmr{margin:16px 0 4px;padding:10px 14px;border-left:4px solid var(--green);background:var(--green-bg);border-radius:8px}.ans-hmr h4{margin:0 0 2px}.ans-hmr .note{margin:4px 0}
