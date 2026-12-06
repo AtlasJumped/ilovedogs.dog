@@ -8,7 +8,7 @@
   if (!form || !box || !out) return;
   var CARDS = [], IDF = {}, N = 0, lastQ = '';
 
-  var STOP = {}; ('a an the my our your his her its their is are was were be been am do does did has have had i we you he she it they this that these those of to in on at for with and or but if so as by from up out about into over just really very some any what when why how can could should would will may might me us him them not no yes please help dog dogs puppy puppies pup pet got get gets getting keeps keep seems seem think thinks something there here now today yesterday tonight morning night little bit lot lots much many also too still again been being after before while').split(' ').forEach(function (w) { STOP[w] = 1; });
+  var STOP = {}; ('a an the my our your his her its their is are was were be been am do does did has have had i we you he she it they this that these those of to in on at for with and or but if so as by from up out about into over just really very some any what when why how can could should would will may might me us him them not no yes please help dog dogs puppy puppies pup pet got get gets getting keeps keep seems seem think thinks something there here now today yesterday tonight morning night little bit lot lots much many also too still again been being after before while cant cannot wont isnt doesnt dont didnt').split(' ').forEach(function (w) { STOP[w] = 1; });
 
   /* An ask that starts with "=" matches only as a whole phrase; its words are not used as loose match words. A card with st: 1 keeps its title words out of the strong match words too. */
   /* phrases an owner would say, mapped to the words our cards use */
@@ -30,7 +30,7 @@
     [/\b(stomach|belly|tummy|abdomen) (?:is |looks |seems |feels )?(swollen|bloated|hard|tight|distended|huge|big)\b/g, ' swollen belly bloat '],
     [/\b(swollen|bloated|hard|tight|distended) (stomach|belly|tummy|abdomen)\b/g, ' swollen belly bloat '],
     [/\b(ate|eaten|eat|eats|eating|swallow\w*|drank|drink|drunk|lick\w*|chew\w*|got into|gotten into|ingest\w*|consum\w*)\b/g, ' ate '],
-    [/\b(shak\w+|trembl\w+|twitch\w+|convuls\w+)\b/g, ' shaking seizure '],
+    [/\b(shak\w+|trembl\w+|twitch\w+|convuls\w+)\b(?! (?:(?:his|her|its|the|their) )?(?:head|ears?|paw|toy|water|off)\b)/g, ' shaking seizure '],
     [/\b(wobbl\w+|stagger\w+|stumbl\w+|off balance|losing balance|lost balance|drunk walking)\b/g, ' staggering '],
     [/\b(hit by (?:a |the )?(?:car|truck|bike))\b/g, ' trauma injured '],
     [/\b(vet|veterinarian|doctor|er|emergency room|animal hospital)\b/g, ' vet ']
@@ -61,11 +61,14 @@
     if (w.length > 3 && /s$/.test(w) && !/ss$/.test(w)) return w.slice(0, -1);
     return w;
   }
+  /* everyday words that are never enough on their own to pick a card; a whole phrase or a more specific word must match too */
+  var GEN = {}, GENW = 'big hard stomach head back run runs go need who call number people free water hot red lost walk leg put weight day days left outside through feel feels dry nose ear ears tree treat stuck paper bag body hair tie stick neck move mouth stop blue chest heart wake white yellow sick dark drink energy mixed other safe which bad eat food foods human table avoid animal control phone come comes nothing try trying heavy heavily stress soft loose cry crying hurt injury fall falling straight balance hold holding drag dragging passed responding stopped serious vet object foreign skin boiling chemical cord fell normal warm anti engine fluid station dead holiday christmas plant snack rope ice cream milk powder baking grounds ground home house car new old young small large long short good best better time week month year first last high low open close side top bottom front light fast slow play toy bed floor door yard park';
   function toks(s) {
     var a = norm(s).split(' '), o = [];
     for (var i = 0; i < a.length; i++) { var w = a[i]; if (!w || STOP[w] || w === 'ate' || w.length < 2) continue; o.push(stem(w)); }
     return o;
   }
+  GENW.split(' ').forEach(function (w) { GEN[w] = 1; GEN[stem(w)] = 1; });
   function index() {
     var df = {};
     CARDS.forEach(function (c) {
@@ -87,11 +90,13 @@
     var ateQ = nq.indexOf(' ate ') > -1;
     CARDS.forEach(function (c) {
       /* a question about something eaten or licked is never answered with a routine care card */
-      if (ateQ && c.st) return;
+      if (ateQ && c.g === 'Staying healthy') return;
       var s = 0, hi = 0, ph = 0, got = {};
       /* the words of a whole phrase that matched count as matched words for this card */
       for (var i = 0; i < c._ph.length; i++) if (nq.indexOf(c._ph[i]) > -1) { ph = Math.max(ph, c._ph[i].length); c._pt[i].forEach(function (t) { got[t] = 1; }); }
-      keys.forEach(function (t) { var w = IDF[t] || unknown; if (c._hi[t] || got[t]) { s += w; hi += w; } else if (c._lo[t]) s += w * 0.3; });
+      var strong = false;
+      keys.forEach(function (t) { var w = IDF[t] || unknown; if (c._hi[t] || got[t]) { s += w; hi += w; if (c._hi[t] && !GEN[t]) strong = true; } else if (c._lo[t]) s += w * 0.3; });
+      if (!ph && !strong) return;
       var cover = total ? s / total : 0;
       var score = cover + (ph ? 0.35 + Math.min(ph, 30) / 100 : 0) + hi / 40;
       if (hi > 0 || ph) list.push({ c: c, score: score, cover: cover, ph: ph });
@@ -167,7 +172,7 @@
   }
   form.addEventListener('submit', function (e) { e.preventDefault(); var q = box.value.trim(); if (q) show(q); });
 
-  fetch('/data/answers.json?v=5').then(function (r) { return r.json(); }).then(function (j) {
+  fetch('/data/answers.json?v=6').then(function (r) { return r.json(); }).then(function (j) {
     CARDS = j.cards || []; index(); browse();
     if (meta) { var src = {}; CARDS.forEach(function (c) { (c.src || []).forEach(function (s) { src[s.u] = 1; }); }); meta.textContent = CARDS.length + ' answers so far, from ' + Object.keys(src).length + ' sources. Last updated ' + (j.updated || '') + '. More are being gathered now.'; }
     function fromHash() { var h = (location.hash || '').replace(/^#a-/, ''); if (!h || h === location.hash) return; for (var i = 0; i < CARDS.length; i++) if (CARDS[i].id === h) { out.textContent = ''; out.hidden = false; out.appendChild(render(CARDS[i])); break; } }

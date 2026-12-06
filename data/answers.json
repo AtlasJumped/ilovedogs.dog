@@ -1,5 +1,5 @@
 {
- "v": 5,
+ "v": 6,
  "updated": "2026-12-05",
  "cards": [
   {
@@ -76,7 +76,7 @@
     "sugarless gum",
     "chewing gum",
     "gum",
-    "breath mints",
+    "=breath mints",
     "mints",
     "sugar free candy",
     "toothpaste",
@@ -1583,6 +1583,224 @@
     {
      "t": "Merck Veterinary Manual: What to Do in a Dog or Cat Emergency",
      "u": "https://merckvetmanual.com/special-pet-topics/emergencies/emergency-care-for-dogs-and-cats"
+    }
+   ]
+  },
+  {
+   "id": "itch",
+   "g": "Common problems",
+   "st": 1,
+   "title": "Itchy skin and allergies",
+   "asks": [
+    "itchy",
+    "itch",
+    "itching",
+    "itches",
+    "allergy",
+    "allergies",
+    "atopic",
+    "dermatitis",
+    "=wont stop scratching",
+    "=will not stop scratching",
+    "=keeps scratching",
+    "=scratching all the time",
+    "=scratching a lot",
+    "=always scratching",
+    "=constantly scratching",
+    "=scratching himself",
+    "=scratching herself",
+    "=licking paws",
+    "=licking his paws",
+    "=licking her paws",
+    "=chewing paws",
+    "=chewing his paws",
+    "=chewing her paws",
+    "=biting his paws",
+    "=biting her paws",
+    "=skin allergy",
+    "=skin allergies",
+    "=allergy shots",
+    "=allergy test",
+    "=allergy testing",
+    "=red itchy skin"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "See your vet to find the cause. Fleas, mites, infections, and food reactions have to be ruled out first.",
+    "Ask your vet about bathing. The Merck Veterinary Manual says baths every week or two can lower the allergens on the skin."
+   ],
+   "dont": [],
+   "know": [
+    "The Merck Veterinary Manual describes atopic dermatitis as a long-lasting, itchy skin disease tied to allergens in the surroundings, in food, or from microbes.",
+    "Itching is the main sign. It shows most on the paws, face, ears, the folds of the front legs, the armpits, and the belly.",
+    "It generally starts between 6 months and 3 years of age.",
+    "Scratching leads to hair loss, scrapes, and skin that turns thick and dark. Bacterial and yeast infections on top are common.",
+    "In a small number of dogs, ear infections that keep coming back are the only sign.",
+    "No lab test proves it. Vets diagnose it from the dog's history and signs and by ruling out other itchy diseases. Allergy tests are used to choose allergens for allergy shots, not to make the diagnosis.",
+    "Merck says it cannot be cured and needs lifelong management. Allergy shots are the only treatment that can change the immune response."
+   ],
+   "src": [
+    {
+     "t": "Merck Veterinary Manual: Atopic Dermatitis in Dogs (updated May 2026)",
+     "u": "https://www.merckvetmanual.com/integumentary-system/atopic-dermatitis/canine-atopic-dermatitis"
+    }
+   ]
+  },
+  {
+   "id": "fleaallergy",
+   "g": "Common problems",
+   "st": 1,
+   "title": "Fleas and flea allergy",
+   "asks": [
+    "=flea allergy",
+    "=allergic to fleas",
+    "=flea bites",
+    "=flea bite",
+    "=flea dirt",
+    "=flea comb",
+    "=scratching from fleas",
+    "=itchy from fleas",
+    "=has fleas",
+    "=have fleas",
+    "=got fleas",
+    "=get rid of fleas",
+    "=fleas in my house",
+    "=fleas in the house",
+    "=flea infestation",
+    "=hot spot",
+    "=hot spots"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Check the coat with a fine-tooth flea comb for fleas or flea dirt.",
+    "Ask your vet for flea control for every pet in the home."
+   ],
+   "dont": [],
+   "know": [
+    "The Merck Veterinary Manual describes flea allergy as an allergic reaction to flea saliva.",
+    "The itching and sores are typically on the lower back, the base of the tail, and the back and inner thighs, with hair loss and crusty bumps. Over time the skin can turn thick and dark.",
+    "It can lead to hot spots, bacterial skin infections, and yeast infections.",
+    "Vets diagnose it from the history, the signs, and finding fleas or flea dirt. Merck says allergy skin tests and blood tests are no longer recommended for this.",
+    "Clearing fleas completely can take up to 3 months, because of the fleas already in the home.",
+    "Prevention means treating the affected pet and the other pets in the household."
+   ],
+   "src": [
+    {
+     "t": "Merck Veterinary Manual: Flea Allergy Dermatitis in Dogs and Cats (updated May 2026)",
+     "u": "https://www.merckvetmanual.com/integumentary-system/fleas-and-flea-allergy-dermatitis/flea-allergy-dermatitis"
+    }
+   ]
+  },
+  {
+   "id": "earinfection",
+   "g": "Common problems",
+   "st": 1,
+   "title": "Ear infections",
+   "asks": [
+    "otitis",
+    "=ear infection",
+    "=ear infections",
+    "=infected ear",
+    "=shaking head",
+    "=shaking his head",
+    "=shaking her head",
+    "=shakes his head",
+    "=shakes her head",
+    "=head shaking",
+    "=smelly ears",
+    "=smelly ear",
+    "=ears smell",
+    "=ear smells",
+    "=ears stink",
+    "=ear discharge",
+    "=gunk in ears",
+    "=gunk in his ears",
+    "=gunk in her ears",
+    "=scratching ears",
+    "=scratching his ear",
+    "=scratching her ear",
+    "=scratching his ears",
+    "=scratching her ears",
+    "=scratching at his ear",
+    "=scratching at her ear",
+    "=red ears",
+    "=red ear",
+    "=ear mites",
+    "=clean ears",
+    "=clean my dogs ears",
+    "=clean his ears",
+    "=clean her ears",
+    "=ear cleaning",
+    "=ear drops",
+    "=yeast in ears",
+    "=ear yeast",
+    "=yeast infection in ear",
+    "=yeast infection in ears"
+   ],
+   "urg": "vet",
+   "flags": [],
+   "do": [
+    "See your vet soon. The Merck Veterinary Manual says prompt veterinary attention is needed when ear changes appear.",
+    "Keep the ear canals dry, and keep water out of the ears at bath time."
+   ],
+   "dont": [
+    "Do not use cotton swabs, or anything that pushes debris deeper into the ear canal.",
+    "Do not use home remedies such as vinegar mixtures. Merck says they can worsen swelling and raise the risk of infection."
+   ],
+   "know": [
+    "Inflammation of the outer ear canal is the most common ear disorder in dogs. One or both ears can be affected.",
+    "Signs are head shaking, a bad smell, redness, swelling, scratching, discharge, and scaly skin. The ear can be painful or itchy.",
+    "Causes include parasites, objects in the canal, allergies, bacteria or yeast, and middle ear infections. Ear shape makes some dogs more likely to get it.",
+    "Unless every cause is treated, it often returns.",
+    "Vets usually clean and dry the ear first, because discharge or wax can stop ear medicines from working.",
+    "Treatment has to continue until the infection is fully cleared. Long-running cases can take months, and some dogs need lifelong treatment."
+   ],
+   "src": [
+    {
+     "t": "Merck Veterinary Manual, dog owners: Ear Infections and Otitis Externa in Dogs (updated April 2026)",
+     "u": "https://www.merckvetmanual.com/veterinary/dog-owners/ear-disorders-of-dogs/ear-infections-and-otitis-externa-in-dogs"
+    }
+   ]
+  },
+  {
+   "id": "mange",
+   "g": "Common problems",
+   "st": 1,
+   "title": "Mange and mites",
+   "asks": [
+    "mange",
+    "mite",
+    "scabies",
+    "demodex",
+    "demodectic",
+    "demodicosis",
+    "sarcoptic",
+    "=walking dandruff",
+    "=skin mites"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "See your vet. Mange is diagnosed with skin scrapings.",
+    "If people in the home get itchy, the Merck Veterinary Manual says they may check with their own doctor."
+   ],
+   "dont": [],
+   "know": [
+    "Sarcoptic mange (scabies): the itching comes on suddenly, with small solid bumps that turn into crusted sores. They usually show first on the belly, chest, ears, elbows, and legs.",
+    "Merck says this kind spreads easily between animals by contact and can infect people.",
+    "Demodex mites live in small numbers in the hair follicles of all dogs, which is normal.",
+    "Localized demodex mange is 1 to 5 small hairless, red, scaly patches, mostly in dogs under 1 year. The itch is mild or absent, and most cases clear without treatment.",
+    "Generalized demodex mange is widespread hair loss and inflamed skin, often with a bacterial infection. It needs medical treatment, which can take several months.",
+    "When no mites are found but the signs fit, the vet may try treatment anyway.",
+    "Treatment should include all dogs and other animals that have been in contact, and bedding and carpets should be treated too.",
+    "Because demodex mange may be inherited, Merck says affected dogs should not be bred."
+   ],
+   "src": [
+    {
+     "t": "Merck Veterinary Manual, dog owners: Mite Infestation (Mange, Acariasis, Scabies) in Dogs (updated April 2026)",
+     "u": "https://merckvetmanual.com/dog-owners/skin-disorders-of-dogs/mite-infestation-mange-acariasis-scabies-in-dogs"
     }
    ]
   },
