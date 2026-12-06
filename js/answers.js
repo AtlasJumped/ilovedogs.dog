@@ -172,7 +172,7 @@
   }
   form.addEventListener('submit', function (e) { e.preventDefault(); var q = box.value.trim(); if (q) show(q); });
 
-  fetch('/data/answers.json?v=6').then(function (r) { return r.json(); }).then(function (j) {
+  fetch('/data/answers.json?v=7').then(function (r) { return r.json(); }).then(function (j) {
     CARDS = j.cards || []; index(); browse();
     if (meta) { var src = {}; CARDS.forEach(function (c) { (c.src || []).forEach(function (s) { src[s.u] = 1; }); }); meta.textContent = CARDS.length + ' answers so far, from ' + Object.keys(src).length + ' sources. Last updated ' + (j.updated || '') + '. More are being gathered now.'; }
     function fromHash() { var h = (location.hash || '').replace(/^#a-/, ''); if (!h || h === location.hash) return; for (var i = 0; i < CARDS.length; i++) if (CARDS[i].id === h) { out.textContent = ''; out.hidden = false; out.appendChild(render(CARDS[i])); break; } }

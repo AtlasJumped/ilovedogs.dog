@@ -1,5 +1,5 @@
 {
- "v": 6,
+ "v": 7,
  "updated": "2026-12-05",
  "cards": [
   {
@@ -1805,6 +1805,203 @@
    ]
   },
   {
+   "id": "diabetes",
+   "g": "Common problems",
+   "st": 1,
+   "title": "Diabetes",
+   "asks": [
+    "diabetes",
+    "diabetic",
+    "insulin",
+    "ketoacidosis",
+    "hypoglycemia",
+    "=blood sugar",
+    "=low blood sugar",
+    "=high blood sugar",
+    "=sugar diabetes",
+    "=missed insulin",
+    "=too much insulin",
+    "=insulin shot",
+    "=insulin shots"
+   ],
+   "urg": "watch",
+   "flags": [
+    "A diabetic dog that is weak, vomiting, dehydrated, or not eating",
+    "A dog on insulin that is weak, confused, trembling, or having a seizure"
+   ],
+   "do": [
+    "For a diabetic dog that is weak, vomiting, dehydrated, or not eating, go to a vet now. Cornell calls diabetic ketoacidosis a medical emergency.",
+    "For low blood sugar in a dog on insulin, Cornell says to rub corn syrup on the gums and then contact your vet right away."
+   ],
+   "dont": [
+    "Do not increase the insulin without your vet's instructions."
+   ],
+   "know": [
+    "Cornell's canine health center lists the main signs of diabetes as more thirst, more urination, more appetite, and weight loss.",
+    "It is seen more in middle-aged female dogs, in dogs that have had pancreatitis, and in some breeds, such as Samoyeds, Miniature Schnauzers, and Poodles.",
+    "Vets diagnose it from the signs together with blood work and a urine test.",
+    "Treatment is insulin injected under the skin twice a day at mealtimes, with the same amount of food at the same times each day.",
+    "Dogs with diabetes generally need insulin for life.",
+    "Signs of low blood sugar are weakness, poor appetite, confusion, tremors, and seizures.",
+    "Cornell says diabetes can be managed well enough to give a dog a good quality of life."
+   ],
+   "src": [
+    {
+     "t": "Cornell Riney Canine Health Center: Diabetes in dogs",
+     "u": "https://www.vet.cornell.edu/index%2ephp/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/diabetes-dogs"
+    }
+   ]
+  },
+  {
+   "id": "arthritis",
+   "g": "Common problems",
+   "st": 1,
+   "title": "Arthritis",
+   "asks": [
+    "arthritis",
+    "osteoarthritis",
+    "arthritic",
+    "=stiff joints",
+    "=stiff legs",
+    "=stiff back legs",
+    "=stiff in the morning",
+    "=stiff after sleeping",
+    "=stiff after resting",
+    "=stiff when he gets up",
+    "=stiff when she gets up",
+    "=joint pain",
+    "=sore joints",
+    "=joint supplements"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "See your vet for a diagnosis and a pain plan.",
+    "If your dog is overweight, ask your vet about weight loss. The Merck Veterinary Manual lists it as part of treatment."
+   ],
+   "dont": [],
+   "know": [
+    "The Merck Veterinary Manual says the cartilage in a joint may wear down over time. This can follow an injury, an infection, an immune problem, or a joint that did not form properly.",
+    "Signs are lameness, joint swelling, muscle wasting, a thickened and scarred joint lining, and loss of movement in the joint.",
+    "Merck lists these treatments: weight loss if needed, exercise on soft surfaces, warm compresses on the sore joints, and anti-inflammatory pain medicine from the vet.",
+    "Merck notes that long-term use of those medicines can cause stomach and gut problems, and that steroids are usually given only for a short time.",
+    "Surgery is an option for some dogs, such as keyhole joint surgery, joint stabilizing or fusion, and joint replacement.",
+    "We have not yet opened a source on joint supplements."
+   ],
+   "src": [
+    {
+     "t": "Merck Veterinary Manual, dog owners: Osteoarthritis (Degenerative Joint Disease) (updated November 2025)",
+     "u": "https://www.merckvetmanual.com/dog-owners/bone%2C-joint%2C-and-muscle-disorders-of-dogs/osteoarthritis-degenerative-joint-disease"
+    }
+   ]
+  },
+  {
+   "id": "gumdisease",
+   "g": "Common problems",
+   "st": 1,
+   "title": "Gum disease and bad breath",
+   "asks": [
+    "gingivitis",
+    "periodontitis",
+    "periodontal",
+    "=gum disease",
+    "=bad breath",
+    "=breath stinks",
+    "=breath smells",
+    "=stinky breath",
+    "=smelly breath",
+    "=bleeding gums",
+    "=gums are bleeding",
+    "=gums bleed",
+    "=red gums",
+    "=gums are red",
+    "=swollen gums",
+    "=gums are swollen",
+    "=losing teeth",
+    "=teeth falling out",
+    "=teeth are falling out",
+    "=loose tooth",
+    "=loose teeth",
+    "=tooth fell out"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Have your vet check your dog's mouth.",
+    "Brush your dog's teeth every day. The Merck Veterinary Manual says daily brushing is best."
+   ],
+   "dont": [
+    "Do not use toothpaste made for people."
+   ],
+   "know": [
+    "The Merck Veterinary Manual says gum disease comes from bacteria (plaque) building up at the gum line.",
+    "Early gum disease is called gingivitis. The gums turn red or purple, swell at the edge, and bleed when touched. Bad breath is common.",
+    "Gingivitis can be reversed with proper tooth cleaning, which is done while the dog is under anesthesia.",
+    "Left alone, it may lead to periodontitis, which cannot be reversed and goes on to tooth loss if it is not treated.",
+    "Merck calls gum disease the major reason dogs lose teeth. Gingivitis is often first noticed around 2 years of age, and periodontitis usually begins at 4 to 6 years.",
+    "For a dog that will not allow brushing, wiping the teeth with gauze at least every 2 to 3 days can remove plaque."
+   ],
+   "src": [
+    {
+     "t": "Merck Veterinary Manual, dog owners: Dental Disorders of Dogs (updated October 2025)",
+     "u": "https://www.merckvetmanual.com/veterinary/dog-owners/digestive-disorders-of-dogs/dental-disorders-of-dogs"
+    }
+   ]
+  },
+  {
+   "id": "brokentooth",
+   "g": "Common problems",
+   "st": 1,
+   "title": "A broken or discolored tooth",
+   "asks": [
+    "=broken tooth",
+    "=broke a tooth",
+    "=broke his tooth",
+    "=broke her tooth",
+    "=broke its tooth",
+    "=cracked tooth",
+    "=cracked a tooth",
+    "=chipped tooth",
+    "=chipped a tooth",
+    "=fractured tooth",
+    "=tooth broke",
+    "=tooth is broken",
+    "=tooth is cracked",
+    "=tooth is chipped",
+    "=discolored tooth",
+    "=tooth turned gray",
+    "=tooth turned grey",
+    "=tooth is gray",
+    "=tooth is grey",
+    "=gray tooth",
+    "=grey tooth",
+    "=purple tooth",
+    "=brown tooth",
+    "=baby teeth",
+    "=baby tooth",
+    "=retained baby teeth",
+    "=puppy teeth not falling out"
+   ],
+   "urg": "info",
+   "flags": [],
+   "do": [
+    "Have your vet check the tooth."
+   ],
+   "dont": [],
+   "know": [
+    "The Merck Veterinary Manual says teeth break from accidents such as falls, fights, and car accidents, and from biting hard things: real bones, hooves, antlers, hard nylon toys, rocks, fences, or cages.",
+    "When the break reaches the pulp inside the tooth, the tooth needs a root canal or has to be removed.",
+    "Signs of a tooth problem: a painful tooth that your dog does not want touched, a tooth that turns reddish brown, purple, or gray, a break you can see, a red or black hole in the tooth, a swollen face, and eating less.",
+    "Baby teeth that do not fall out as the adult teeth come in can push teeth out of place and affect the bite. Merck says removing them promptly usually prevents problems."
+   ],
+   "src": [
+    {
+     "t": "Merck Veterinary Manual, dog owners: Dental Disorders of Dogs (updated October 2025)",
+     "u": "https://www.merckvetmanual.com/veterinary/dog-owners/digestive-disorders-of-dogs/dental-disorders-of-dogs"
+    }
+   ]
+  },
+  {
    "id": "antifreeze",
    "g": "Ate something",
    "title": "My dog drank antifreeze",
@@ -2808,11 +3005,7 @@
     "=clean teeth",
     "=clean my dogs teeth",
     "=care for my dogs teeth",
-    "=look after my dogs teeth",
-    "=bad breath",
-    "=gum disease",
-    "=breath stinks",
-    "=breath smells"
+    "=look after my dogs teeth"
    ],
    "urg": "info",
    "flags": [],
